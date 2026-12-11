@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { site, oficinas, getOficinaCapital, pagesCentrales } from '../data/datos.js';
 
 const capital = getOficinaCapital();
-const description = `Consulta REPUVE Saltillo: verifica placas, NIV y reporte de robo gratis. Oficinas en Saltillo (capital de Coahuila), Ramos Arizpe, Arteaga. Trámites, citas, requisitos 2026.`;
+const description = `Cómo consultar el REPUVE en Saltillo: guía para revisar placas, NIV y reporte de robo en el portal del REPUVE. Oficinas, citas y requisitos 2026.`;
 
 // Schema Organization
 const orgSchema = {
@@ -74,7 +74,7 @@ const faqSchema = {
 ---
 
 <Base
-  title="REPUVE Saltillo 2026 — Consulta de Placas, NIV y Reporte de Robo"
+  title="REPUVE Saltillo 2026 — Cómo consultar placas, NIV y reporte de robo"
   description={description}
   schema={[orgSchema, officesListSchema, faqSchema]}
 >
@@ -85,13 +85,13 @@ const faqSchema = {
         <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
         Sitio informativo de Saltillo, Coahuila
       </span>
-      <h1>REPUVE Saltillo: Consulta de Placas, NIV y Reporte de Robo</h1>
+      <h1>REPUVE Saltillo: cómo consultar placas, NIV y reporte de robo</h1>
       <p class="hero-subtitle">
-        Verifica el estatus legal de cualquier vehículo en Saltillo de forma <strong>gratuita</strong>.
+        Te explicamos cómo revisar, <strong>gratis</strong> y en el portal del REPUVE, el estatus legal de un vehículo en Saltillo.
         Encuentra oficinas, horarios, requisitos, costos y trámites del Registro Público Vehicular en toda la entidad.
       </p>
       <div class="hero-buttons">
-        <a href="#consultar" class="btn btn-white"><i class="fa-solid fa-magnifying-glass"></i> Consultar ahora</a>
+        <a href="#consultar" class="btn btn-white"><i class="fa-solid fa-magnifying-glass"></i> Cómo consultar</a>
         <a href="/agendar-cita/" class="btn btn-secondary" style="color:white;border-color:white"><i class="fa-solid fa-calendar-check"></i> Agendar cita</a>
       </div>
     </div>
@@ -103,12 +103,12 @@ const faqSchema = {
       <div class="consulta-launcher">
         <div class="consulta-launcher-header">
           <span class="consulta-launcher-badge">
-            <i class="fa-solid fa-shield-halved"></i> Consulta segura y gratuita
+            <i class="fa-solid fa-book-open"></i> Guía paso a paso
           </span>
-          <h2 class="consulta-launcher-title">Consultá el REPUVE de tu vehículo en 2 minutos</h2>
+          <h2 class="consulta-launcher-title">Cómo consultar el REPUVE de un vehículo</h2>
           <p class="consulta-launcher-subtitle">
-            Verificá el estatus legal de cualquier vehículo en Saltillo: reporte de robo, datos oficiales, historial.
-            Elegí cómo querés consultar:
+            La consulta se hace en el portal del REPUVE, del Gobierno de México, no en este sitio.
+            Elegí la guía según el dato que tengas:
           </p>
         </div>
 
@@ -118,10 +118,10 @@ const faqSchema = {
               <i class="fa-solid fa-square"></i>
             </div>
             <div class="option-body">
-              <div class="option-title">Consultar por <strong>placa</strong></div>
+              <div class="option-title">Guía: consulta por <strong>placa</strong></div>
               <div class="option-desc">El dato más fácil de obtener. 5 a 7 caracteres alfanuméricos.</div>
               <div class="option-cta">
-                Empezar consulta <i class="fa-solid fa-arrow-right"></i>
+                Ver guía <i class="fa-solid fa-arrow-right"></i>
               </div>
             </div>
           </a>
@@ -131,21 +131,20 @@ const faqSchema = {
               <i class="fa-solid fa-barcode"></i>
             </div>
             <div class="option-body">
-              <div class="option-title">Consultar por <strong>NIV / VIN</strong></div>
+              <div class="option-title">Guía: consulta por <strong>NIV / VIN</strong></div>
               <div class="option-desc">Verificación más confiable. 17 caracteres únicos del vehículo.</div>
               <div class="option-cta">
-                Empezar consulta <i class="fa-solid fa-arrow-right"></i>
+                Ver guía <i class="fa-solid fa-arrow-right"></i>
               </div>
             </div>
           </a>
         </div>
 
         <div class="consulta-launcher-features">
-          <span><i class="fa-solid fa-check"></i> 100% gratuito</span>
+          <span><i class="fa-solid fa-check"></i> Consulta gratuita en el portal del REPUVE</span>
           <span><i class="fa-solid fa-check"></i> Sin registro</span>
-          <span><i class="fa-solid fa-check"></i> Datos oficiales REPUVE</span>
-          <span><i class="fa-solid fa-check"></i> 2 minutos</span>
-        </div>
+          <span><i class="fa-solid fa-check"></i> Paso a paso</span>
+                  </div>
 
         <p class="consulta-launcher-help">
           ¿No sabés qué dato usar? <a href="/consulta-ciudadana/">Lee la guía completa de la consulta ciudadana</a>
@@ -165,7 +164,7 @@ const faqSchema = {
           <div class="icon-wrap"><i class="fa-solid fa-magnifying-glass"></i></div>
           <h3>Consultar un vehículo</h3>
           <p>Verifica si un auto o moto tiene reporte de robo, adeudos o restricciones legales antes de comprarlo.</p>
-          <a href="/consulta-ciudadana/" class="btn btn-primary">Iniciar consulta</a>
+          <a href="/consulta-ciudadana/" class="btn btn-primary">Ver cómo consultar</a>
         </div>
         <div class="info-card">
           <div class="icon-wrap"><i class="fa-solid fa-calendar-check"></i></div>
@@ -332,7 +331,7 @@ const faqSchema = {
             <i class="fa-solid fa-calendar-check"></i> Agendar cita
           </a>
           <a href="/consulta-ciudadana/" class="cta-button">
-            <i class="fa-solid fa-magnifying-glass"></i> Consulta gratis
+            <i class="fa-solid fa-magnifying-glass"></i> Cómo consultar
           </a>
           <a href={`/oficinas/${capital.slug}/`} class="cta-button">
             <i class="fa-solid fa-building"></i> Ver más sobre esta oficina
@@ -362,7 +361,7 @@ const faqSchema = {
         <div class="feature">
           <i class="fa-solid fa-gauge-high"></i>
           <h3>Consulta inmediata</h3>
-          <p>Sistema online disponible 24/7. Resultados al instante ingresando placa o NIV.</p>
+          <p>El portal del REPUVE funciona en línea: con la placa o el NIV ves el estatus del vehículo.</p>
         </div>
         <div class="feature">
           <i class="fa-solid fa-hand-holding-dollar"></i>
@@ -397,10 +396,10 @@ const faqSchema = {
   <!-- CTA FINAL -->
   <section class="cta-section">
     <div class="container">
-      <h2>Verifica tu vehículo ahora mismo</h2>
-      <p>La consulta ciudadana es gratuita y toma menos de 2 minutos. Ingresa el número de placa o NIV.</p>
+      <h2>¿Vas a revisar un vehículo?</h2>
+      <p>La consulta ciudadana del portal del REPUVE es gratuita. Te mostramos cómo hacerla con la placa, el NIV o el folio.</p>
       <a href="/consulta-ciudadana/" class="btn btn-white btn-large">
-        <i class="fa-solid fa-magnifying-glass"></i> Consultar REPUVE gratis
+        <i class="fa-solid fa-magnifying-glass"></i> Ver la guía de consulta
       </a>
     </div>
   </section>

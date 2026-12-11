@@ -1,8 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import ConsultaForm from '../components/ConsultaForm.astro';
-import { pagesCentrales, getPageBySlug, getRelatedPages, site, iconForCategory } from '../data/datos.js';
+import GuiaConsultaOficial from '../components/GuiaConsultaOficial.astro';
+import { pagesCentrales, getPageBySlug, getRelatedPages, site, iconForCategory, oficinas } from '../data/datos.js';
 
 export function getStaticPaths() {
   return pagesCentrales.map(p => ({
@@ -14,12 +14,12 @@ export function getStaticPaths() {
 const { page } = Astro.props;
 const related = getRelatedPages(page.slug, 7);
 
-// Slugs donde queremos mostrar el formulario de consulta al inicio del article-main
+// Slugs donde se muestra la guía de consulta (sin formulario) al inicio del article-main
 const SLUGS_CON_FORM = ['consulta-ciudadana', 'consulta-por-placa', 'consulta-por-niv'];
 const showForm = SLUGS_CON_FORM.includes(page.slug);
 
-// Tab por defecto según el slug
-const defaultTab = page.slug === 'consulta-por-niv' ? 'niv' : 'placa';
+// Variante de la guía según el slug
+const tipoGuia = page.slug === 'consulta-por-niv' ? 'niv' : page.slug === 'consulta-por-placa' ? 'placa' : 'ciudadana';
 
 // "Próximos pasos" — varían por intención (slug o categoría)
 const NEXT_STEPS_BY_SLUG: Record<string, { title: string, items: { label: string, href: string, icon: string, desc: string }[] }> = {
@@ -75,14 +75,14 @@ const NEXT_STEPS_BY_SLUG: Record<string, { title: string, items: { label: string
     title: 'Si te robaron el auto',
     items: [
       { label: 'Reporte de robo paso a paso', href: '/reporte-robo-vehicular/', icon: 'fa-file-shield', desc: 'Denuncia + REPUVE' },
-      { label: 'Verificá si tu auto fue recuperado', href: '/vehiculos-recuperados/', icon: 'fa-car-side', desc: 'Lista de recuperados' },
+      { label: 'Verificá si tu auto fue recuperado', href: '/vehiculos-recuperados/', icon: 'fa-car-side', desc: 'Cómo saberlo' },
       { label: 'Consulta REPUVE', href: '/consulta-ciudadana/', icon: 'fa-magnifying-glass', desc: 'Verificá el estatus' },
     ]
   },
   'regularizacion-autos-chocolate': {
     title: 'Próximos pasos',
     items: [
-      { label: 'Oficina más cercana', href: '/oficinas/ciudad-juarez/', icon: 'fa-location-dot', desc: 'Saltillo (frontera)' },
+      { label: 'Oficina más cercana', href: '/oficinas/', icon: 'fa-location-dot', desc: 'Ver todas las oficinas' },
       { label: 'Documentos requeridos', href: '/requisitos/', icon: 'fa-folder-open', desc: 'Lista completa' },
       { label: 'Chip REPUVE', href: '/chip-repuve/', icon: 'fa-microchip', desc: 'Después de regularizar' },
     ]
@@ -134,7 +134,7 @@ const NEXT_STEPS_BY_CATEGORY: Record<string, { title: string, items: { label: st
   'Informacion': {
     title: 'Relacionado',
     items: [
-      { label: 'Consulta REPUVE gratis', href: '/consulta-ciudadana/', icon: 'fa-magnifying-glass', desc: 'En 2 minutos' },
+      { label: 'Cómo consultar el REPUVE', href: '/consulta-ciudadana/', icon: 'fa-magnifying-glass', desc: 'Guía paso a paso' },
       { label: 'Oficinas en Saltillo', href: '/oficinas/', icon: 'fa-location-dot', desc: '7 sedes disponibles' },
       { label: 'Preguntas frecuentes', href: '/preguntas-frecuentes/', icon: 'fa-circle-question', desc: 'Dudas comunes' },
     ]
@@ -349,7 +349,7 @@ const breadcrumbs = [
 
       <div class="cta-row">
         <a href="/consulta-ciudadana/" class="btn btn-primary">
-          <i class="fa-solid fa-magnifying-glass"></i> Consulta gratis
+          <i class="fa-solid fa-magnifying-glass"></i> Cómo consultar
         </a>
         <a href={`tel:${site.phone_repuve.replace(/\s/g,'')}`} class="btn btn-secondary">
           <i class="fa-solid fa-phone"></i> {site.phone_repuve}
@@ -361,7 +361,7 @@ const breadcrumbs = [
       <article class="article-main">
         {showForm && (
           <div style="margin-bottom: var(--space-7)">
-            <ConsultaForm defaultTab={defaultTab} bg="light" />
+            <GuiaConsultaOficial tipo={tipoGuia} />
           </div>
         )}
 
@@ -418,17 +418,17 @@ const breadcrumbs = [
             </a>
 
             {/* CARD 4: Consulta (verbo: VERIFICAR/CHECAR) */}
-            <a href="/consulta-ciudadana/" class="key-info-item" aria-label="Verificar vehículo en el REPUVE gratis">
+            <a href="/consulta-ciudadana/" class="key-info-item" aria-label="Guía para consultar un vehículo en el REPUVE">
               <div class="key-info-icon">
                 <i class="fa-solid fa-magnifying-glass"></i>
               </div>
               <div class="key-info-content">
-                <div class="key-info-label">Verificación gratuita</div>
-                <div class="key-info-value">Checa placa o NIV</div>
-                <div class="key-info-desc">Resultado en 2 minutos</div>
+                <div class="key-info-label">Guía de consulta</div>
+                <div class="key-info-value">Por placa, NIV o folio</div>
+                <div class="key-info-desc">En el portal del REPUVE</div>
               </div>
               <span class="key-info-btn">
-                <i class="fa-solid fa-shield-halved"></i> Verificar vehículo
+                <i class="fa-solid fa-book-open"></i> Ver la guía
               </span>
             </a>
 
@@ -452,10 +452,10 @@ const breadcrumbs = [
                 </div>
                 <div class="cta-mid-body">
                   <div class="cta-mid-title">¿Querés actuar ahora?</div>
-                  <p class="cta-mid-desc">Consultá el REPUVE gratis o agendá tu cita en línea sin moverte de donde estás.</p>
+                  <p class="cta-mid-desc">Mirá cómo consultar el REPUVE en su portal o cómo agendar tu cita en línea.</p>
                   <div class="cta-mid-actions">
                     <a href="/consulta-ciudadana/" class="btn btn-primary">
-                      <i class="fa-solid fa-magnifying-glass"></i> Consultar gratis
+                      <i class="fa-solid fa-magnifying-glass"></i> Cómo consultar
                     </a>
                     <a href="/agendar-cita/" class="btn btn-accent">
                       <i class="fa-solid fa-calendar-check"></i> Agendar cita
@@ -546,11 +546,9 @@ const breadcrumbs = [
         <div class="related-card">
           <h3>Oficinas principales</h3>
           <ul>
-            <li><a href="/oficinas/saltillo-satelite/"><span>Saltillo</span><i class="fa-solid fa-chevron-right"></i></a></li>
-            <li><a href="/oficinas/ciudad-juarez/"><span>Saltillo</span><i class="fa-solid fa-chevron-right"></i></a></li>
-            <li><a href="/oficinas/cuauhtemoc/"><span>Ramos Arizpe</span><i class="fa-solid fa-chevron-right"></i></a></li>
-            <li><a href="/oficinas/delicias/"><span>Delicias</span><i class="fa-solid fa-chevron-right"></i></a></li>
-            <li><a href="/oficinas/hidalgo-del-parral/"><span>Arteaga</span><i class="fa-solid fa-chevron-right"></i></a></li>
+            {oficinas.map(o => (
+              <li><a href={`/oficinas/${o.slug}/`}><span>{o.ciudad_completa}</span><i class="fa-solid fa-chevron-right"></i></a></li>
+            ))}
             <li><a href="/oficinas/"><span><strong>Ver todas las oficinas</strong></span><i class="fa-solid fa-chevron-right"></i></a></li>
           </ul>
         </div>
@@ -560,10 +558,10 @@ const breadcrumbs = [
     <!-- CTA final -->
     <section class="cta-section">
       <div>
-        <h2>¿Necesitas verificar un vehículo?</h2>
-        <p>Consulta gratis el estatus REPUVE de cualquier auto o moto en menos de 2 minutos.</p>
+        <h2>¿Vas a revisar un vehículo?</h2>
+        <p>La consulta ciudadana del REPUVE es gratuita y se hace en su portal. Te explicamos cómo hacerla con la placa, el NIV o el folio.</p>
         <a href="/consulta-ciudadana/" class="btn btn-white btn-large">
-          <i class="fa-solid fa-magnifying-glass"></i> Consultar ahora
+          <i class="fa-solid fa-magnifying-glass"></i> Ver la guía de consulta
         </a>
       </div>
     </section>
@@ -571,9 +569,9 @@ const breadcrumbs = [
 
   <!-- Sticky bottom CTA mobile-only -->
   <div class="sticky-bottom-cta">
-    <a href="/consulta-ciudadana/#consultar" class="sticky-cta-btn sticky-cta-btn-primary" aria-label="Consultar gratis">
+    <a href="/consulta-ciudadana/#consultar" class="sticky-cta-btn sticky-cta-btn-primary" aria-label="Cómo consultar el REPUVE">
       <i class="fa-solid fa-magnifying-glass"></i>
-      <span>Consultar</span>
+      <span>Guía</span>
     </a>
     <a href={`tel:${site.phone_repuve.replace(/\s/g,'')}`} class="sticky-cta-btn" aria-label="Llamar REPUVE">
       <i class="fa-solid fa-phone"></i>

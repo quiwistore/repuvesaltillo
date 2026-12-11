@@ -103,11 +103,11 @@
   "pages_centrales": [
     {
       "slug": "consulta-ciudadana",
-      "h1": "Consulta Ciudadana REPUVE Coahuila: Cómo Verificar un Vehículo Gratis",
-      "title": "Consulta Ciudadana REPUVE Coahuila 2026 - Verifica Placas, NIV, Reporte Robo",
-      "meta": "Consulta ciudadana REPUVE Coahuila 100% gratis. Verifica placas, NIV o folio. Detecta vehículos con reporte de robo en Coahuila antes de comprar. Tutorial paso a paso 2026.",
+      "h1": "Cómo consultar el REPUVE en Coahuila: guía de la consulta ciudadana",
+      "title": "Cómo hacer la consulta ciudadana REPUVE Saltillo paso a paso",
+      "meta": "Guía de la consulta ciudadana del REPUVE en Coahuila: qué datos tener (placa, NIV o folio), cómo usar el portal y qué significa cada resultado.",
       "category": "Consulta",
-      "status_chip": "Gratis · En línea · 2 minutos",
+      "status_chip": "Guía paso a paso · Portal del REPUVE",
       "intro": "La <strong>consulta ciudadana del REPUVE en Coahuila</strong> es el servicio gratuito más importante para verificar el estatus legal de cualquier vehículo registrado en México. Ya sea que estés a punto de comprar un auto usado en Saltillo capital, Saltillo capital o cualquier otro municipio del estado, esta consulta te dice <strong>en menos de 2 minutos</strong> si el vehículo tiene reporte de robo, restricciones legales o si está limpio para ser transferido a tu nombre. <br><br>El servicio lo opera la Secretaría Ejecutiva del Sistema Nacional de Seguridad Pública (SESNSP), organismo federal del Gobierno de México que mantiene la base de datos nacional vehicular. <strong>La consulta es 100% gratuita, sin registro y disponible 24/7.</strong> Si alguien te cobra por hacerla, es un fraude — denúncialo.",
       "sections": [
         {
@@ -209,11 +209,11 @@
     },
     {
       "slug": "consulta-por-placa",
-      "h1": "Consulta REPUVE por Placa en Coahuila: Verifica Cualquier Vehículo Gratis",
-      "title": "Consulta REPUVE por Placa Coahuila - Gratis y Sin Registro (2026)",
-      "meta": "Cómo consultar el REPUVE por placa en Coahuila paso a paso. Verificá reporte de robo, estatus legal y datos del vehículo gratis en menos de 2 minutos. Tutorial 2026.",
+      "h1": "Cómo consultar el REPUVE por placa en Coahuila",
+      "title": "Cómo consultar REPUVE Saltillo por placa (guía 2026)",
+      "meta": "Paso a paso para consultar una placa en el portal del REPUVE desde Coahuila: formato correcto, qué datos muestra y qué hacer si tiene reporte de robo.",
       "category": "Consulta",
-      "status_chip": "Gratis · 5-7 caracteres · Sin registro",
+      "status_chip": "Guía paso a paso · Placa de 5 a 7 caracteres",
       "intro": "La <strong>consulta REPUVE por placa</strong> es la forma más rápida de verificar un vehículo en Coahuila. Si vas a comprar un auto usado y solo tenés a la vista las placas (porque el vendedor todavía no te muestra la factura), con este dato podés saber en <strong>menos de 2 minutos</strong> si el vehículo tiene reporte de robo, alertas legales o si el estatus es 'limpio'.<br><br>En Coahuila, las placas particulares son alfanuméricas con formato típico de 7 caracteres (ejemplo: <code>ABC1234</code>). El sistema del REPUVE acepta consultas con placas de cualquier estado de la República — no hay restricción geográfica, es una base federal.",
       "sections": [
         {
@@ -303,9 +303,9 @@
     },
     {
       "slug": "consulta-por-niv",
-      "h1": "Consulta REPUVE por NIV en Coahuila: Verifica por Número de Identificación Vehicular",
-      "title": "Consulta REPUVE por NIV/VIN Coahuila 2026 - 17 Caracteres Únicos",
-      "meta": "Consulta REPUVE por NIV en Coahuila: la verificación más confiable de cualquier vehículo. Tutorial paso a paso, dónde encontrar el NIV, errores comunes. Gratis 2026.",
+      "h1": "Cómo consultar el REPUVE por NIV en Coahuila",
+      "title": "Cómo consultar REPUVE Saltillo por NIV (guía 2026)",
+      "meta": "Cómo consultar el REPUVE con el NIV (17 caracteres) en el portal del REPUVE: dónde encontrar el NIV, pasos, errores comunes y qué significa cada resultado.",
       "category": "Consulta",
       "status_chip": "17 caracteres exactos · Único por vehículo",
       "intro": "La <strong>consulta REPUVE por NIV</strong> (Número de Identificación Vehicular, también llamado VIN) es la verificación más confiable que existe para un vehículo. A diferencia de las placas — que pueden cambiarse con cualquier trámite de Control Vehicular — el NIV es <strong>único, irrepetible y permanente</strong> durante toda la vida del vehículo. Cualquier intento de alterarlo es un delito federal grave.<br><br>En Coahuila y en todo México, antes de comprar un auto usado o realizar un trámite vehicular importante, <strong>siempre conviene consultar por NIV</strong>. Es el dato que el REPUVE usa para cruzar información con todas las bases nacionales y de seguridad.",
@@ -701,7 +701,7 @@
       "slug": "requisitos",
       "h1": "Requisitos REPUVE Coahuila 2026: Documentos para Cada Trámite",
       "title": "Requisitos REPUVE Coahuila 2026 - Documentos Necesarios por Trámite",
-      "meta": "Documentos requeridos para trámites REPUVE en Coahuila 2026: regularización, inscripción, cambio propietario, baja vehicular. Listas completas + tips para no perder el viaje. Guía oficial.",
+      "meta": "Documentos requeridos para trámites REPUVE en Coahuila 2026: regularización, inscripción, cambio propietario, baja vehicular. Listas completas + tips para no perder el viaje. Guía 2026.",
       "category": "Tramite",
       "status_chip": "Lista verificada 2026 · Por trámite",
       "intro": "Saber exactamente <strong>qué documentos llevar al módulo REPUVE en Coahuila</strong> es la diferencia entre completar tu trámite en 1 hora o perder un día entero. Cada trámite tiene requisitos específicos, y la mayoría exige documentación original (no fotocopias). Si te falta uno solo, el módulo te rechaza y tenés que reagendar — perdiendo tu lugar.<br><br>En esta guía actualizada a 2026 te detallamos los requisitos para los <strong>6 trámites más comunes</strong> en Coahuila: regularización de autos chocolate, inscripción al REPUVE, cambio de propietario, alta de placas, baja vehicular y reposición de chip. Compará tu carpeta con esta lista antes de salir de tu casa.",
@@ -1105,11 +1105,11 @@
           "body": [
             "<strong>Saltillo (Capital)</strong>: Carretera a Torreón Km. 25, Cd. Satélite Norte, 31074. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalle</a>",
             "<strong>Saltillo capital</strong>: Bld. Oscar Flores 3920, Partido Iglesias, 32528 (más módulos). <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalle</a>",
-            "<strong>Ramos Arizpe</strong>: Av. 16 de Septiembre y Calle 5a Norte, Centro, 31500. <a href='/oficinas/cuauhtemoc/'>Ver detalle</a>",
-            "<strong>Delicias</strong>: Av. 6a Sur y Calle Mariano Matamoros, Centro, 33000. <a href='/oficinas/delicias/'>Ver detalle</a>",
-            "<strong>Arteaga</strong>: Av. Independencia 56, Centro, 33800. <a href='/oficinas/hidalgo-del-parral/'>Ver detalle</a>",
-            "<strong>General Cepeda</strong>: Av. Constitución y Calle 16, Centro, 31700. <a href='/oficinas/nuevo-casas-grandes/'>Ver detalle</a>",
-            "<strong>Ciudad Camargo</strong>: Blvd. González Ortega 1124, Centro, 33700. <a href='/oficinas/camargo/'>Ver detalle</a>"
+            "<strong>Ramos Arizpe</strong>: Av. 16 de Septiembre y Calle 5a Norte, Centro, 31500. <a href='/oficinas/'>Ver detalle</a>",
+            "<strong>Delicias</strong>: Av. 6a Sur y Calle Mariano Matamoros, Centro, 33000. <a href='/oficinas/'>Ver detalle</a>",
+            "<strong>Arteaga</strong>: Av. Independencia 56, Centro, 33800. <a href='/oficinas/'>Ver detalle</a>",
+            "<strong>General Cepeda</strong>: Av. Constitución y Calle 16, Centro, 31700. <a href='/oficinas/'>Ver detalle</a>",
+            "<strong>Ciudad Camargo</strong>: Blvd. González Ortega 1124, Centro, 33700. <a href='/oficinas/'>Ver detalle</a>"
           ]
         },
         {
@@ -1137,7 +1137,7 @@
         },
         {
           "q": "¿Cuál es la oficina REPUVE más cercana a la frontera con Estados Unidos?",
-          "a": "<strong>Saltillo capital</strong> es la oficina con presencia más fuerte en frontera, con múltiples módulos distribuidos por la ciudad. <a href='/oficinas/nuevo-casas-grandes/'>General Cepeda</a> también atiende a quienes residen cerca de la frontera por la región noroeste."
+          "a": "<strong>Saltillo capital</strong> es la oficina con presencia más fuerte en frontera, con múltiples módulos distribuidos por la ciudad. <a href='/oficinas/'>General Cepeda</a> también atiende a quienes residen cerca de la frontera por la región noroeste."
         },
         {
           "q": "¿Las oficinas tienen estacionamiento?",
@@ -1178,11 +1178,11 @@
         {
           "heading": "Cómo llegar a las otras oficinas del estado",
           "body": [
-            "<strong>Ramos Arizpe</strong>: <a href='/oficinas/cuauhtemoc/'>Av. 16 de Septiembre y Calle 5a Norte</a>, en el Centro. Acceso fácil por la Carretera 57 Saltillo-Monterrey.",
-            "<strong>Delicias</strong>: <a href='/oficinas/delicias/'>Av. 6a Sur y Mariano Matamoros</a>, Centro. A 15 minutos del centro histórico.",
-            "<strong>Arteaga</strong>: <a href='/oficinas/hidalgo-del-parral/'>Av. Independencia 56</a>, Centro. Cerca de la Catedral.",
-            "<strong>General Cepeda</strong>: <a href='/oficinas/nuevo-casas-grandes/'>Av. Constitución y Calle 16</a>, Centro.",
-            "<strong>Camargo</strong>: <a href='/oficinas/camargo/'>Blvd. González Ortega 1124</a>, Centro."
+            "<strong>Ramos Arizpe</strong>: <a href='/oficinas/'>Av. 16 de Septiembre y Calle 5a Norte</a>, en el Centro. Acceso fácil por la Carretera 57 Saltillo-Monterrey.",
+            "<strong>Delicias</strong>: <a href='/oficinas/'>Av. 6a Sur y Mariano Matamoros</a>, Centro. A 15 minutos del centro histórico.",
+            "<strong>Arteaga</strong>: <a href='/oficinas/'>Av. Independencia 56</a>, Centro. Cerca de la Catedral.",
+            "<strong>General Cepeda</strong>: <a href='/oficinas/'>Av. Constitución y Calle 16</a>, Centro.",
+            "<strong>Camargo</strong>: <a href='/oficinas/'>Blvd. González Ortega 1124</a>, Centro."
           ]
         },
         {
@@ -1417,7 +1417,7 @@
       "slug": "vehiculos-recuperados",
       "h1": "Vehículos Recuperados Coahuila",
       "title": "Vehículos Recuperados REPUVE Saltillo - Lista y Cómo Recuperar tu Auto",
-      "meta": "Lista de vehículos recuperados en Saltillo. Cómo saber si tu auto robado fue encontrado y cómo recuperarlo. Trámite con la Fiscalía y REPUVE.",
+      "meta": "Vehículos recuperados en Saltillo: Cómo saber si tu auto robado fue encontrado y cómo recuperarlo. Trámite con la Fiscalía y REPUVE.",
       "category": "Problemas comunes",
       "status_chip": "Recuperación tras robo",
       "intro": "Cuando un vehículo robado es encontrado por las autoridades en Saltillo, su estatus en el REPUVE cambia a <strong>'recuperado'</strong>. Esta guía explica cómo verificar si tu auto fue recuperado, qué pasos seguir para reclamarlo, y qué hacer si encuentras un vehículo abandonado que sospechas pueda estar reportado.",

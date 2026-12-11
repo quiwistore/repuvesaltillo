@@ -1,0 +1,18 @@
+---
+// Aviso visible arriba (dic 2026): sitio independiente, no oficial, sin consultas.
+import { site } from '../data/datos.js';
+---
+<div class="aviso-no-oficial" role="note">
+  <div class="container">
+    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+    <p><strong>Sitio informativo independiente.</strong> No es el REPUVE ni el Gobierno de {site.state} y no realiza consultas de vehículos: la consulta se hace en el portal del REPUVE. <a href="/consulta-ciudadana/">Cómo consultar</a></p>
+  </div>
+</div>
+
+<style>
+  .aviso-no-oficial { background: var(--color-bg-alt); border-bottom: 1px solid var(--color-border); font-size: 0.85rem; color: var(--color-text); }
+  .aviso-no-oficial .container { display: flex; gap: var(--space-2); align-items: flex-start; padding-top: var(--space-2); padding-bottom: var(--space-2); }
+  .aviso-no-oficial i { color: var(--color-info); margin-top: 3px; flex-shrink: 0; }
+  .aviso-no-oficial p { margin: 0; line-height: 1.45; }
+  .aviso-no-oficial a { color: var(--color-primary); font-weight: 600; white-space: nowrap; }
+</style>

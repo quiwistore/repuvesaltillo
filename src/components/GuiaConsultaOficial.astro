@@ -1,0 +1,115 @@
+---
+// GuiaConsultaOficial.astro — guía estática (sin formulario ni JS) de cómo
+// consultar el REPUVE en el portal del Gobierno de México.
+// Reemplaza al antiguo ConsultaForm (dic 2026). Este sitio no hace consultas.
+// Fuente: SESNSP, "Consulta Ciudadana del Registro Público Vehicular (REPUVE)",
+// gob.mx (publicada 26/09/2025), leída el 11/12/2026.
+
+interface Props {
+  tipo?: 'ciudadana' | 'placa' | 'niv';
+}
+
+const { tipo = 'ciudadana' } = Astro.props;
+const PORTAL_URL = 'https://www2.repuve.gob.mx:8443/ciudadania/';
+const FICHA_GOB_URL = 'https://www.gob.mx/sesnsp/acciones-y-programas/consulta-ciudadana-del-registro-publico-vehicular-repuve';
+
+const titulo = tipo === 'placa'
+  ? 'Cómo consultar una placa en el portal del REPUVE'
+  : tipo === 'niv'
+    ? 'Cómo consultar un NIV en el portal del REPUVE'
+    : 'Cómo hacer la consulta ciudadana en el portal del REPUVE';
+
+const datoPaso = tipo === 'placa'
+  ? 'Escribí la placa tal como aparece en la lámina, sin guiones ni espacios. El portal también acepta el NIV o el folio de la constancia de inscripción.'
+  : tipo === 'niv'
+    ? 'Escribí el NIV completo (17 caracteres, sin guiones ni espacios). El portal también acepta la placa o el folio de la constancia de inscripción.'
+    : 'Capturá uno de estos datos: el NIV, la placa o el folio de la constancia de inscripción, sin guiones ni espacios.';
+---
+
+<section class="guia-oficial" id="consultar" aria-labelledby="guia-oficial-titulo">
+  <p class="guia-oficial-nota">
+    <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+    <span>Este sitio no hace consultas ni guarda datos de vehículos. La consulta se hace únicamente en el portal del REPUVE, del Gobierno de México, y es gratuita.</span>
+  </p>
+
+  <h2 id="guia-oficial-titulo">{titulo}</h2>
+
+  <ol class="guia-oficial-pasos">
+    <li><strong>Entrá a la Consulta Ciudadana del REPUVE</strong> en <code>www2.repuve.gob.mx:8443/ciudadania</code>. Es el enlace que publica el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública (SESNSP) en gob.mx.</li>
+    <li><strong>Elegí el dato del vehículo.</strong> {datoPaso}</li>
+    <li><strong>Completá la verificación de seguridad</strong> que muestre el portal y enviá la búsqueda.</li>
+    <li><strong>Leé el estatus y comparalo</strong> con la factura, la tarjeta de circulación y el NIV grabado en el vehículo.</li>
+  </ol>
+
+  <div class="guia-oficial-acciones">
+    <a href={PORTAL_URL} class="btn btn-primary" rel="noopener nofollow" target="_blank">
+      <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Ir al portal del REPUVE
+    </a>
+    <a href={FICHA_GOB_URL} class="guia-oficial-alt" rel="noopener nofollow" target="_blank">¿No carga? Abrí la ficha de la consulta en gob.mx</a>
+  </div>
+
+  <div class="guia-oficial-grid">
+    <div>
+      <h3>Qué tener a mano</h3>
+      <ul>
+        <li><strong>Placa:</strong> la de la lámina o la tarjeta de circulación.</li>
+        <li><strong>NIV:</strong> 17 caracteres; está en el parabrisas, la puerta del conductor y la factura. <a href="/donde-esta-niv/">Dónde encontrar el NIV</a>.</li>
+        <li><strong>Folio de constancia:</strong> figura en la <a href="/constancia-inscripcion/">constancia de inscripción</a>.</li>
+        <li><strong>Factura y tarjeta de circulación</strong>, para comparar los datos que muestre el portal.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Qué puede mostrar el resultado</h3>
+      <ul>
+        <li><strong>Situación legal:</strong> si el vehículo tiene o no reporte de robo.</li>
+        <li><strong>Estatus jurídico:</strong> si está vinculado a algún proceso judicial.</li>
+        <li><strong>Datos del vehículo:</strong> marca, modelo, año, tipo y color, la entidad que lo registró y el número de constancia de inscripción.</li>
+        <li><strong>Sin registros:</strong> puede ser un dato mal escrito o un vehículo no inscrito. <a href="/auto-no-aparece-repuve/">Qué hacer si no aparece</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="guia-oficial-robo">
+    <h3><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Si aparece con reporte de robo</h3>
+    <p>No lo compres ni entregues dinero o anticipos, y guardá una captura del resultado con la fecha. Si el vehículo es tuyo, seguí los pasos de <a href="/auto-robado/">auto con reporte de robo</a> y de <a href="/reporte-robo-vehicular/">reporte de robo vehicular</a>; si ya lo recuperaste, mirá <a href="/vehiculos-recuperados/">vehículos recuperados</a>.</p>
+  </div>
+
+  <p class="guia-oficial-fuente">
+    Fuente: SESNSP, <a href={FICHA_GOB_URL} rel="noopener nofollow" target="_blank">Consulta Ciudadana del Registro Público Vehicular (REPUVE)</a>, gob.mx. Consultada el 11 de diciembre de 2026.
+  </p>
+</section>
+
+<style>
+  .guia-oficial {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6) var(--space-5);
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 90px;
+  }
+  .guia-oficial h2 { margin: 0 0 var(--space-4); font-size: clamp(1.35rem, 3vw, 1.7rem); }
+  .guia-oficial h3 { font-size: 1.05rem; margin: 0 0 var(--space-3); color: var(--color-text); }
+  .guia-oficial-nota {
+    display: flex; gap: var(--space-3); align-items: flex-start;
+    background: var(--color-bg-alt); border-radius: var(--radius-md);
+    padding: var(--space-3) var(--space-4); margin: 0 0 var(--space-5);
+    font-size: 0.92rem; color: var(--color-text);
+  }
+  .guia-oficial-nota i { color: var(--color-info); margin-top: 4px; flex-shrink: 0; }
+  .guia-oficial-pasos { margin: 0 0 var(--space-5); padding-left: 1.4rem; }
+  .guia-oficial-pasos li { margin-bottom: var(--space-3); line-height: 1.6; }
+  .guia-oficial-pasos code { font-family: var(--font-mono); font-size: 0.88em; overflow-wrap: anywhere; }
+  .guia-oficial-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-5); margin-bottom: var(--space-6); }
+  .guia-oficial-alt { font-size: 0.9rem; color: var(--color-text-muted); }
+  .guia-oficial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--space-5); margin-bottom: var(--space-5); }
+  .guia-oficial-grid ul { margin: 0; padding-left: 1.2rem; }
+  .guia-oficial-grid li { margin-bottom: var(--space-2); font-size: 0.95rem; line-height: 1.55; }
+  .guia-oficial-robo { border-left: 4px solid var(--color-danger); background: var(--color-primary-light); padding: var(--space-4) var(--space-5); border-radius: 0 var(--radius-md) var(--radius-md) 0; margin-bottom: var(--space-4); }
+  .guia-oficial-robo h3 { color: var(--color-danger); display: flex; gap: var(--space-2); align-items: center; }
+  .guia-oficial-robo p { margin: 0; font-size: 0.95rem; }
+  .guia-oficial-fuente { font-size: 0.82rem; color: var(--color-text-soft); margin: 0; }
+  @media (max-width: 600px) {
+    .guia-oficial { padding: var(--space-5) var(--space-4); }
+  }
+</style>

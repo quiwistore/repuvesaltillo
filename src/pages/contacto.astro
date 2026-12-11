@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { site } from '../data/datos.js';
+import { site, oficinas } from '../data/datos.js';
 import L from '../data/legal.json';
 import LS from '../data/contacto.json';
 
@@ -63,7 +63,7 @@ const breadcrumbs = [
 
       <h2>Para tramites especificos</h2>
       <ul>
-        <li><strong>Consulta ciudadana online:</strong> <a href={site.official_consulta} rel="noopener nofollow">{site.official_consulta}</a></li>
+        <li><strong>Consulta ciudadana online:</strong> <a href={site.official_consulta} rel="noopener nofollow" style="overflow-wrap:anywhere">{site.official_consulta}</a></li>
         <li><strong>Regularizacion de autos chocolate:</strong> <a href="https://regularizaauto.sspc.gob.mx" rel="noopener nofollow">regularizaauto.sspc.gob.mx</a></li>
         <li><strong>Reporte de robo vehicular:</strong> Llama al 911 o a la Fiscalia Especializada en Robo de Vehiculos del Estado de Saltillo.</li>
         <li><strong>Atencion ciudadana del Gobierno:</strong> <a href={`mailto:${site.state_attorney_email}`}>{site.state_attorney_email}</a></li>
@@ -72,13 +72,9 @@ const breadcrumbs = [
       <h2>Oficinas REPUVE en Saltillo</h2>
       <p>Visita la pagina de cada oficina para ver direccion, mapa, telefono local y horarios:</p>
       <ul>
-        <li><a href="/oficinas/saltillo-satelite/">Saltillo</a> - Carretera a Torreón Km. 25, Cd. Satélite Norte</li>
-        <li><a href="/oficinas/ciudad-juarez/">Ciudad Juarez</a> - Lib. Óscar Flores Tapia Km 1.5</li>
-        <li><a href="/oficinas/cuauhtemoc/">Cuauhtemoc</a></li>
-        <li><a href="/oficinas/delicias/">Delicias</a></li>
-        <li><a href="/oficinas/hidalgo-del-parral/">Arteaga</a></li>
-        <li><a href="/oficinas/nuevo-casas-grandes/">General Cepeda</a></li>
-        <li><a href="/oficinas/camargo/">General Cepeda</a></li>
+        {oficinas.map(o => (
+          <li><a href={`/oficinas/${o.slug}/`}>{o.ciudad_completa}</a> - {o.direccion_corta}</li>
+        ))}
       </ul>
 
       <h2>Sobre este sitio</h2>

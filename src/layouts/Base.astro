@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import AvisoNoOficial from '../components/AvisoNoOficial.astro';
 
 export interface Props {
   title: string;
@@ -84,6 +85,7 @@ schemaArray.unshift({
 <body>
   <a href="#main" class="sr-only">Saltar al contenido principal</a>
   <Header />
+  <AvisoNoOficial />
   <main id="main">
     <slot />
   </main>
