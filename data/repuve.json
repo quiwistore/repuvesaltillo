@@ -42,7 +42,7 @@
         "Alta y reposición de placas",
         "Baja vehicular",
         "Pago de multas y adeudos",
-        "Pago de regularización ($2,500)",
+        "Pago de regularización (si hay un esquema vigente)",
         "Traslado de dominio (cambio de propietario)"
       ],
       "ciudades_cercanas": [
@@ -388,7 +388,7 @@
         },
         {
           "q": "¿Sirve para consultar autos importados de Estados Unidos?",
-          "a": "Sí, si están <strong>regularizados</strong> en México. Los autos chocolate sin regularizar no aparecen en REPUVE porque no están inscritos. Una vez regularizados ($2,500 MXN, ver <a href='/regularizacion-autos-chocolate/'>regularización</a>), figuran normalmente."
+          "a": "Sí, si están <strong>regularizados</strong> en México. Los autos chocolate sin regularizar no aparecen en REPUVE porque no están inscritos. Una vez regularizados (ver <a href='/regularizacion-autos-chocolate/'>regularización</a>), figuran normalmente."
         },
         {
           "q": "¿Puedo conseguir el NIV de un auto sin verlo físicamente?",
@@ -416,7 +416,7 @@
         {
           "heading": "Plataforma oficial para agendar citas REPUVE en Coahuila",
           "body": [
-            "Para <strong>regularización de autos chocolate</strong>, la plataforma oficial es <a href='https://regularizaauto.sspc.gob.mx' rel='noopener nofollow'>regularizaauto.sspc.gob.mx</a>, operada por la Secretaría de Seguridad y Protección Ciudadana (SSPC) del Gobierno Federal. Es donde generás tu línea de captura ($2,500 MXN) y agendás cita en el módulo de tu preferencia.",
+            "Para <strong>regularización de autos chocolate</strong>, la plataforma oficial es <a href='https://regularizaauto.sspc.gob.mx' rel='noopener nofollow'>regularizaauto.sspc.gob.mx</a>, operada por la Secretaría de Seguridad y Protección Ciudadana (SSPC) del Gobierno Federal. Es donde generás tu línea de captura y agendás cita en el módulo de tu preferencia.",
             "Para <strong>inscripción al REPUVE de vehículos nuevos o usados</strong>, el proceso varía: si comprás auto nuevo en agencia, la propia agencia hace el alta. Si es usado y querés inscribirlo, podés acudir a la oficina REPUVE más cercana — en Coahuila tenemos 2 oficinas — o llamar al <a href='tel:8007378831'>800 737 8831</a> para coordinar.",
             "Para <strong>chip REPUVE</strong>, la instalación se hace en módulo. No siempre requiere cita previa formal (algunos módulos atienden por orden de llegada en horarios específicos), pero conviene llamar antes para confirmar.",
             "<strong>Tip importante:</strong> el portal del REPUVE oficial principal (<a href='https://www2.repuve.gob.mx:8443/ciudadania/'>www2.repuve.gob.mx:8443/ciudadania/</a>) es solo para CONSULTAS gratuitas, no para agendar citas presenciales. Para citas, usá regularizaauto.sspc.gob.mx o llamá a la línea nacional."
@@ -427,7 +427,7 @@
           "body": [
             "<strong>1. Entrá a regularizaauto.sspc.gob.mx</strong> (para regularización) o llamá al 800 REPUVE 1 (para otros trámites). Si es regularización, creá tu cuenta con CURP, correo electrónico y teléfono.",
             "<strong>2. Llenás el formulario con datos del vehículo:</strong> NIV (17 caracteres), marca, modelo, año, color, placas si tiene. Datos personales: nombre completo, CURP, ID oficial, comprobante de domicilio.",
-            "<strong>3. Generá la línea de captura</strong> ($2,500 MXN si es regularización; otros trámites pueden ser gratuitos). Te aparece una referencia bancaria.",
+            "<strong>3. Generá la línea de captura</strong> (si el trámite tiene costo). Te aparece una referencia bancaria.",
             "<strong>4. Pagá en banco autorizado:</strong> HSBC, Banamex, Banorte, BBVA, Santander, Scotiabank. Podés pagar en sucursal, app o transferencia. <strong>Conservá el comprobante de pago</strong> — lo necesitás el día de la cita.",
             "<strong>5. Elegí el módulo donde vas a acudir</strong>: el sistema muestra los módulos disponibles en Coahuila. Cuidado: no todos los módulos están operativos todo el año (los itinerantes abren por temporadas).",
             "<strong>6. Seleccioná fecha y hora.</strong> El sistema muestra solo los slots disponibles. <strong>Las citas se llenan rápido</strong>, especialmente en Saltillo capital.",
@@ -443,7 +443,7 @@
             "<strong>Factura original del vehículo</strong>: para autos nacionales, factura del fabricante o de la agencia. Para autos importados regularizados, título original del país de origen (Title en autos de EE.UU.).",
             "<strong>Tarjeta de circulación</strong> vigente (si el auto ya tenía placas).",
             "<strong>Para regularización de autos chocolate</strong>: manifiesto firmado en tinta azul + 2 fotografías del vehículo (parabrisas con NIV visible y puerta del piloto).",
-            "<strong>Comprobante de pago bancario</strong> ($2,500 MXN para regularización) — el original sellado por el banco o la confirmación de transferencia.",
+            "<strong>Comprobante de pago bancario</strong> — el original sellado por el banco o la confirmación de transferencia.",
             "<strong>Cita previa impresa o en celular</strong> — con el folio claramente visible.",
             "<strong>El vehículo físicamente</strong> debes presentarlo. Si llegas sin auto el módulo te rechaza el trámite."
           ]
@@ -489,7 +489,7 @@
         },
         {
           "q": "¿Es gratis agendar la cita en Coahuila?",
-          "a": "<strong>Agendar la cita es gratis</strong>. El costo va por el trámite específico: regularización $2,500 MXN, inscripción/chip generalmente sin costo. Pago es a través de línea de captura bancaria."
+          "a": "El costo depende del trámite. Para la regularización de autos chocolate, el decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo. Para los trámites estatales, consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado."
         },
         {
           "q": "¿Puedo cambiar de módulo después de agendar?",
@@ -608,12 +608,12 @@
           ]
         },
         {
-          "heading": "Costos aproximados de inscripción 2026",
+          "heading": "Costos de inscripción 2026",
           "body": [
-            "<strong>Vehículo nuevo</strong>: gratuito (incluido en gastos de placa)",
-            "<strong>Vehículo usado cambio de propietario</strong>: alrededor de $500-$800 MXN según municipio",
-            "<strong>Regularización auto chocolate</strong>: $2,500 MXN cuota federal + derechos estatales",
-            "<strong>Reposición de constancia</strong>: alrededor de $300 MXN",
+            "<strong>Vehículo nuevo</strong>: el costo corresponde a las placas; en Coahuila son <strong>$1,171 MXN por juego (vigencia de tres años)</strong> (fuente: Ley de Hacienda de Coahuila, art. 96, ejercicio 2026)",
+            "<strong>Vehículo usado cambio de propietario</strong>: consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado",
+            "<strong>Regularización auto chocolate</strong>: el decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo",
+            "<strong>Reposición de constancia</strong>: confirmá el costo en el módulo REPUVE al agendar",
             "Consulta los <a href='/costos/'>costos exactos REPUVE Saltillo 2026</a>"
           ]
         }
@@ -693,7 +693,7 @@
         },
         {
           "q": "¿Es más caro inscribir una moto que un auto?",
-          "a": "Generalmente <strong>es más barato</strong>. Los derechos vehiculares para motos en Saltillo están en alrededor de $300-$600 MXN, dependiendo del cilindraje y modelo."
+          "a": "No necesariamente. La Ley de Hacienda de Coahuila fija para motocicletas el mismo refrendo anual que para autos (<strong>$2,441 MXN</strong>) y el mismo costo de placas (<strong>$1,171 MXN</strong>), según su artículo 96 (ejercicio 2026)."
         }
       ]
     },
@@ -721,7 +721,7 @@
             "&bull; 2 fotografías del vehículo: una del parabrisas con NIV visible, otra de la puerta del piloto.",
             "&bull; Pedimento de internación temporal (si lo tenés).",
             "<strong>Pago:</strong>",
-            "&bull; Línea de captura por <strong>$2,500 MXN</strong>, pagada en banco autorizado.",
+            "&bull; Línea de captura pagada en banco autorizado, si hay un esquema de regularización vigente.",
             "&bull; Comprobante bancario original con sello del banco o confirmación de transferencia.",
             "<strong>Cita previa:</strong> obligatoria en regularizaauto.sspc.gob.mx con el folio impreso o en celular.",
             "Ver <a href='/regularizacion-autos-chocolate/'>guía completa de regularización</a>."
@@ -733,7 +733,7 @@
             "Si comprás un auto nuevo en agencia, la agencia hace la inscripción automáticamente. Si es usado o querés re-inscribirlo, llevá:",
             "<strong>Del propietario:</strong> INE vigente, CURP, comprobante de domicilio reciente.",
             "<strong>Del vehículo:</strong> factura original (con endoso si fue traspasada), tarjeta de circulación vigente (si tiene), pedimento de importación (si es vehículo importado regularizado).",
-            "<strong>Pago:</strong> generalmente gratuito. Si hay costo administrativo es menor a $200 MXN.",
+            "<strong>Pago:</strong> confirmá en el módulo REPUVE si el trámite tiene costo.",
             "<strong>El vehículo físicamente</strong> — el módulo verifica el NIV grabado en el chasis.",
             "<strong>Tip:</strong> verificá que el NIV de la factura coincida con el grabado en el parabrisas y la puerta antes de acudir. Si no coincide, el módulo rechaza el trámite y deberías investigar la procedencia del vehículo."
           ]
@@ -754,7 +754,7 @@
             "&bull; Tarjeta de circulación vigente.",
             "&bull; Constancia REPUVE (gratis online).",
             "&bull; Refrendo vehicular al corriente (sin adeudos).",
-            "&bull; Pago de derechos de cambio de propietario ($1,500-$2,200 MXN según modelo).",
+            "&bull; Pago de derechos de cambio de propietario: consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado.",
             "Ver <a href='/cambio-propietario/'>guía completa de cambio de propietario</a>."
           ]
         },
@@ -766,7 +766,7 @@
             "<strong>Identificación oficial</strong> vigente del propietario.",
             "<strong>CURP</strong> y <strong>comprobante de domicilio</strong> en Saltillo.",
             "<strong>Constancia de inscripción al REPUVE</strong> (gratuita, online).",
-            "<strong>Pago de derechos</strong>: aproximadamente $1,800 a $2,500 MXN dependiendo del modelo, año y tipo de vehículo.",
+            "<strong>Pago de derechos</strong>: <strong>$1,171 MXN por juego (vigencia de tres años)</strong> (fuente: Ley de Hacienda de Coahuila, art. 96, ejercicio 2026).",
             "<strong>Verificación vehicular vigente</strong> (si aplica para vehículos comerciales).",
             "<strong>El vehículo físicamente</strong> en la oficina de Control Vehicular del estado."
           ]
@@ -782,7 +782,7 @@
             "<strong>INE</strong> y <strong>CURP</strong> del propietario.",
             "<strong>Comprobante de domicilio</strong>.",
             "<strong>Refrendo y multas al corriente</strong>: si hay adeudos, deben pagarse antes de la baja.",
-            "<strong>Pago de derechos de baja</strong>: $250-$400 MXN aproximadamente.",
+            "<strong>Pago de derechos de baja</strong>: <strong>$17 MXN (baja de placas)</strong> (fuente: Ley de Hacienda de Coahuila, art. 96, ejercicio 2026).",
             "Ver <a href='/baja-vehicular/'>guía completa</a>."
           ]
         },
@@ -838,42 +838,36 @@
       "slug": "costos",
       "h1": "Costos REPUVE Coahuila 2026: Precios Actualizados por Trámite",
       "title": "Costos REPUVE Coahuila 2026 - Precios Trámites Vehiculares Actualizados",
-      "meta": "Costos actualizados de trámites REPUVE en Coahuila 2026: regularización $2,500 MXN, cambio propietario, alta placas, baja, chip. Tabla completa de precios + dónde pagar.",
+      "meta": "Costos de trámites vehiculares en Coahuila 2026: placas, refrendo, baja y consulta REPUVE gratuita, con la fuente oficial de cada monto.",
       "category": "Tramite",
       "status_chip": "Tabla 2026 · Pagos bancarios",
-      "intro": "Saber <strong>cuánto cuesta cada trámite vehicular en Coahuila</strong> te permite presupuestar correctamente antes de iniciar. Algunos trámites del REPUVE son <strong>completamente gratuitos</strong> (consulta ciudadana, chip RFID, instalación), mientras que otros tienen costos que van desde $250 MXN (baja vehicular) hasta $2,500 MXN (regularización de autos chocolate).<br><br><strong>Cuidado con cobros no oficiales:</strong> si alguien te cobra por hacer la consulta ciudadana, agendar cita o instalar el chip REPUVE, está cometiendo fraude. Solo los trámites de Control Vehicular del Estado de Coahuila y la regularización federal tienen costos legítimos.",
+      "intro": "Saber <strong>cuánto cuesta cada trámite vehicular en Coahuila</strong> te permite presupuestar antes de iniciar. La consulta ciudadana del REPUVE es <strong>gratuita</strong>; los trámites de control vehicular pagan derechos estatales que fija la ley de cada año. Abajo publicamos los montos que figuran en una fuente oficial, con su fuente; para el resto te indicamos dónde consultar el monto vigente.<br><br><strong>Cuidado con cobros no oficiales:</strong> si alguien te cobra por hacer la consulta ciudadana, agendar cita o instalar el chip REPUVE, está cometiendo fraude. Solo los trámites de Control Vehicular del Estado de Coahuila y la regularización federal tienen costos legítimos.",
       "sections": [
         {
-          "heading": "Tabla resumen de costos REPUVE 2026",
+          "heading": "Tabla resumen de costos 2026",
           "body": [
-            "<strong>Trámites gratuitos:</strong>",
-            "&bull; Consulta ciudadana REPUVE (por placa, NIV o folio): <strong>$0 MXN</strong>",
-            "&bull; Agendar cita en plataforma oficial: <strong>$0 MXN</strong>",
-            "&bull; Instalación del chip REPUVE: <strong>$0 MXN</strong>",
-            "&bull; Constancia de inscripción REPUVE (digital): <strong>$0 MXN</strong>",
-            "<strong>Trámites con costo (federal):</strong>",
-            "&bull; Regularización de auto chocolate: <strong>$2,500 MXN</strong>",
-            "&bull; Regularización de motocicleta chocolate: <strong>$2,500 MXN</strong>",
-            "<strong>Trámites con costo (estatal Coahuila):</strong>",
-            "&bull; Alta de placas nuevas: <strong>$1,800-$2,500 MXN</strong>",
-            "&bull; Reposición de placa (una): <strong>$450 MXN</strong>",
-            "&bull; Reposición de juego de placas: <strong>$850 MXN</strong>",
-            "&bull; Cambio de propietario: <strong>$1,500-$2,200 MXN</strong>",
-            "&bull; Reposición de tarjeta de circulación: <strong>$250-$400 MXN</strong>",
-            "&bull; Baja vehicular: <strong>$250-$400 MXN</strong>",
-            "&bull; Refrendo anual: variable según valor del vehículo (~$500-$1,500 MXN)",
-            "<strong>Otros costos relacionados:</strong>",
-            "&bull; Verificación vehicular (solo comerciales): <strong>$200-$600 MXN</strong>",
-            "&bull; Tenencia vehicular: variable según modelo y año (Saltillo actualmente la subsidia para autos particulares modelo ≤8 años).",
-            "<strong>Importante:</strong> los precios pueden tener pequeñas variaciones por municipio (Saltillo vs Saltillo capital). Confirmá el monto exacto al generar tu línea de captura."
+            "<strong>Trámite gratuito:</strong>",
+            "&bull; Consulta ciudadana REPUVE (por placa, NIV o folio): <strong>$0 MXN</strong>. Fuente: <a href='https://www.gob.mx/sesnsp/acciones-y-programas/consulta-ciudadana-del-registro-publico-vehicular-repuve' rel='noopener nofollow'>SESNSP, gob.mx</a>.",
+            "<strong>Regularización federal de autos de procedencia extranjera:</strong>",
+            "&bull; El decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo.",
+            "<strong>Derechos estatales de control vehicular en Coahuila (2026):</strong>",
+            "&bull; Placas: <strong>$1,171 MXN por juego (vigencia de tres años)</strong>",
+            "&bull; Refrendo anual: <strong>$2,441 MXN</strong>",
+            "&bull; Reposición de tarjeta de circulación: <strong>$153 MXN</strong>",
+            "&bull; Baja de placas: <strong>$17 MXN</strong>",
+            "&bull; Constancia de registro vehicular: <strong>$499 MXN</strong>",
+            "&bull; Permiso provisional para circular sin placas (hasta 30 días): <strong>$974 MXN</strong>",
+            "&bull; Cambio de propietario: consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado.",
+            "&bull; Tenencia vehicular: depende de la legislación del estado y del modelo; confirmá si aplica con la dependencia de finanzas del estado.",
+            "<strong>Fuente:</strong> <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> de Zaragoza, artículo 96 (última reforma publicada en el Periódico Oficial el 30/12/2025, aplicable al ejercicio fiscal 2026), consultada el 11 de diciembre de 2026."
           ]
         },
         {
           "heading": "Detalle: regularización de autos chocolate",
           "body": [
-            "El trámite federal más caro pero también el más demandado en zona industrial automotriz. <strong>Costo único: $2,500 MXN</strong>.",
+            "<strong>Estado del decreto:</strong> el decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo.",
             "<strong>Qué incluye:</strong> inscripción al REPUVE, asignación de NCI (Número de Constancia de Inscripción), instalación de chip RFID, regularización legal del vehículo en el padrón nacional.",
-            "<strong>Qué NO incluye:</strong> el alta de placas en Control Vehicular del estado (eso es un trámite estatal posterior, ~$1,800-$2,500 MXN adicionales), ni la tenencia/refrendo del estado.",
+            "<strong>Qué NO incluye:</strong> el alta de placas en Control Vehicular del estado (trámite estatal posterior), ni la tenencia/refrendo del estado.",
             "<strong>Cómo pagar:</strong>",
             "&bull; <strong>1.</strong> Generá la línea de captura en regularizaauto.sspc.gob.mx con tu CURP y datos del vehículo.",
             "&bull; <strong>2.</strong> El sistema te devuelve una referencia bancaria.",
@@ -883,20 +877,14 @@
           ]
         },
         {
-          "heading": "Detalle: costos de alta y reposición de placas en Saltillo",
+          "heading": "Detalle: placas, refrendo y tarjeta de circulación",
           "body": [
-            "<strong>Alta de placas nuevas (vehículo nuevo o usado primer empadrón en Saltillo):</strong>",
-            "&bull; Auto particular nuevo: <strong>$1,800-$2,200 MXN</strong>",
-            "&bull; Auto particular usado: <strong>$2,000-$2,500 MXN</strong>",
-            "&bull; Motocicleta: <strong>$800-$1,200 MXN</strong>",
-            "&bull; Servicio público (taxi, transporte): variable, más caro.",
-            "<strong>Reposición por daño/pérdida:</strong>",
-            "&bull; Una placa: <strong>$450 MXN</strong>",
-            "&bull; Juego de placas: <strong>$850 MXN</strong>",
-            "&bull; Tarjeta de circulación: <strong>$250-$400 MXN</strong>",
-            "<strong>Refrendo anual:</strong> variable según valor catastral del vehículo. Para un auto modelo 2020 valor $200,000 MXN, refrendo típico es $700-$900 MXN/año.",
-            "<strong>Multas por refrendo atrasado:</strong> 5% mensual sobre el monto pendiente. Si pasaste 3 meses sin pagar, ya tenés 15% extra.",
-            "<strong>Dónde pagar:</strong> Recaudación de Rentas del Estado de Saltillo, oficinas físicas o portal en línea <a href='https://www.coahuila.gob.mx' rel='noopener nofollow'>coahuila.gob.mx</a>. Métodos: SPEI, tarjeta de débito/crédito, OXXO, transferencia."
+            "<strong>Placas:</strong> <strong>$1,171 MXN</strong> por juego de placas metálicas con vigencia de tres años; la ley fija el mismo monto para autos, motocicletas y camiones.",
+            "<strong>Refrendo anual:</strong> <strong>$2,441 MXN</strong> para automóviles, camiones y motocicletas. Se paga en los primeros tres meses de cada año.",
+            "<strong>Reposición de tarjeta de circulación:</strong> <strong>$153 MXN</strong>.",
+            "<strong>Número de placa específico</strong> (sujeto a disponibilidad): <strong>$5,724 MXN</strong>.",
+            "<strong>Dónde pagar:</strong> Recaudación de Rentas del Estado de Saltillo, oficinas físicas o portal en línea <a href='https://www.coahuila.gob.mx' rel='noopener nofollow'>coahuila.gob.mx</a>. Métodos: SPEI, tarjeta de débito/crédito, OXXO, transferencia.",
+            "<strong>Fuente:</strong> <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> de Zaragoza, artículo 96 (última reforma publicada en el Periódico Oficial el 30/12/2025, aplicable al ejercicio fiscal 2026), consultada el 11 de diciembre de 2026."
           ]
         },
         {
@@ -912,11 +900,10 @@
         {
           "heading": "Costos ocultos a tener en cuenta",
           "body": [
-            "<strong>Comisiones bancarias:</strong> algunos bancos cobran $20-$50 MXN por gestionar el pago de línea de captura. Banamex y BBVA suelen no cobrar.",
+            "<strong>Comisiones bancarias:</strong> algunos bancos o comercios cobran una comisión por recibir el pago; preguntá antes de pagar.",
             "<strong>Adeudos previos al cambio de propietario:</strong> si el vendedor te traspasa un auto con multas o refrendos atrasados, vos los heredás al hacer el cambio. <strong>Antes de comprar, exigí al vendedor que pague todo lo pendiente.</strong>",
-            "<strong>Diferencia entre municipios:</strong> Saltillo puede tener pequeñas variaciones de precios respecto a Saltillo capital. Generalmente diferencias de $50-$200 MXN.",
             "<strong>Refrendo prorrateado al cambiar de propietario:</strong> si el vendedor ya pagó el refrendo del año en curso, generalmente el comprador no paga nuevamente — pero confirmá esto al hacer el trámite.",
-            "<strong>Servicios de gestor (opcionales):</strong> si contratás un gestor para hacer el trámite por vos, costará entre $500 y $2,000 MXN adicionales según complejidad. <strong>No es obligatorio</strong> contratar gestor — el trámite lo podés hacer vos."
+            "<strong>Servicios de gestor (opcionales):</strong> tienen un costo adicional que fija cada gestor. <strong>No es obligatorio</strong> contratar gestor — el trámite lo podés hacer vos."
           ]
         }
       ],
@@ -926,8 +913,8 @@
           "a": "Es fraude. La consulta ciudadana del REPUVE es 100% gratuita en el portal oficial. Los sitios que cobran están aprovechándose de gente que no sabe dónde acceder al servicio oficial. Denuncia esos sitios al 800 REPUVE 1."
         },
         {
-          "q": "¿El costo de $2,500 de regularización es por vehículo o por persona?",
-          "a": "Por vehículo. Si querés regularizar 2 autos, pagás $5,000 MXN en total. Cada vehículo genera su propia línea de captura."
+          "q": "¿Sigue vigente la regularización de autos chocolate?",
+          "a": "El decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo."
         },
         {
           "q": "¿Puedo pagar el refrendo y multas con tarjeta de crédito?",
@@ -939,15 +926,15 @@
         },
         {
           "q": "¿El costo de cambio de propietario incluye placas nuevas?",
-          "a": "Depende. En algunos casos se mantienen las placas (más barato), en otros se cambian (más caro, ~$2,200 MXN). El sistema determina automáticamente cuál aplica según la antigüedad de las placas."
+          "a": "Depende del caso: si cambian las placas, se pagan también los derechos de placas. Consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado."
         },
         {
           "q": "¿Cuánto cuesta hacer todo el trámite completo si compré un auto chocolate y quiero emplacarlo?",
-          "a": "Aproximadamente: <strong>$2,500 (regularización federal) + $2,000 (alta de placas Coahuila) + $700 (refrendo año actual) = ~$5,200 MXN</strong>. Más cualquier multa pendiente del estado de origen del vehículo."
+          "a": "Depende de si hay un esquema de regularización vigente (el decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo) y de los derechos estatales. En 2026, la Ley de Hacienda de Coahuila fija <strong>$1,171 MXN</strong> por placas y <strong>$2,441 MXN</strong> de refrendo anual (art. 96)."
         },
         {
           "q": "¿Las motos tienen el mismo costo de regularización que los autos?",
-          "a": "Sí, el costo de regularización federal es $2,500 MXN para ambos. El costo estatal de placas para motos es más bajo (~$800-$1,200 MXN)."
+          "a": "La regularización federal tuvo el mismo esquema para autos y motos; el decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo. En Coahuila, placas y refrendo de motos cuestan lo mismo que los de autos ($1,171 y $2,441 MXN en 2026)."
         },
         {
           "q": "¿Puedo deducir los gastos REPUVE en mi declaración fiscal?",
@@ -1341,7 +1328,7 @@
           "body": [
             "<strong>En línea</strong>: portal de Recaudación de Rentas con tarjeta débito/crédito",
             "<strong>En banco</strong>: con línea de captura impresa, en BBVA, Santander, Banamex, HSBC, Banorte",
-            "<strong>En OXXO</strong>: con línea de captura (cobro $11 adicionales)",
+            "<strong>En OXXO</strong>: con línea de captura (el comercio puede cobrar una comisión)",
             "<strong>Presencial</strong>: en las oficinas de recaudación del Gobierno del Estado de Coahuila",
             "<strong>Conserva el comprobante</strong> de pago — lo necesitarás si te detienen las autoridades"
           ]
@@ -1429,7 +1416,7 @@
       "faqs": [
         {
           "q": "¿Cuánto cuesta recuperar mi auto del corralón en Saltillo?",
-          "a": "El costo de corralón en Saltillo varía entre <strong>$150 y $400 MXN por día</strong> que estuvo guardado. Si fue robo, en algunos casos hay descuentos o exención. Pregunta al momento del trámite."
+          "a": "El costo del corralón lo fija el depósito o la autoridad donde está el vehículo y depende de los días de resguardo. Si fue robo, preguntá por descuentos o exención al momento del trámite."
         },
         {
           "q": "¿Mi seguro me paga aún si recuperan el auto?",
@@ -1474,7 +1461,7 @@
           "heading": "Preguntas sobre costos",
           "body": [
             "<strong>¿Cuánto cuesta inscribir un auto nuevo?</strong> Gratis (incluido en placas).",
-            "<strong>¿Cuánto cuesta regularizar un auto chocolate?</strong> Alrededor de $5,500-$7,300 MXN total.",
+            "<strong>¿Cuánto cuesta regularizar un auto chocolate?</strong> El decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo.",
             "<strong>¿Hay descuentos para adultos mayores?</strong> Sí, en algunos derechos estatales.",
             "<strong>¿Puedo pagar con tarjeta?</strong> Sí, en línea y en oficinas de Recaudación.",
             "Ver <a href='/costos/'>tabla completa de costos</a>."
@@ -1494,7 +1481,7 @@
           "body": [
             "<strong>¿Qué es un auto chocolate?</strong> Vehículo de procedencia extranjera no regularizado.",
             "<strong>¿Puedo circular sin regularizarlo?</strong> No, es ilegal y arriesgado.",
-            "<strong>¿Cuánto cuesta regularizar?</strong> $2,500 MXN cuota federal + derechos estatales.",
+            "<strong>¿Cuánto cuesta regularizar?</strong> El decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo.",
             "<strong>¿Qué documentos necesito?</strong> Ver <a href='/regularizacion-autos-chocolate/'>guía completa</a>.",
             "<strong>¿Cualquier auto se puede regularizar?</strong> Solo los que entraron al país antes de octubre 2021."
           ]
@@ -1546,7 +1533,7 @@
         {
           "heading": "Consecuencias de no inscribir tu vehículo",
           "body": [
-            "<strong>Multas administrativas</strong>: entre <strong>$1,000 y $5,000 MXN</strong> según la falta",
+            "<strong>Multas administrativas</strong>: el monto depende de la falta y de la autoridad que la imponga",
             "<strong>Retención del vehículo</strong>: si circulas y te detiene tránsito, pueden retenerlo hasta regularizarlo",
             "<strong>Imposibilidad de vender</strong>: no puedes hacer cambio de propietario válido",
             "<strong>Problemas con seguro</strong>: las aseguradoras requieren inscripción REPUVE válida para indemnizar",
@@ -1730,11 +1717,11 @@
     {
       "slug": "regularizacion-autos-chocolate",
       "h1": "Regularización de Autos Chocolate en Coahuila 2026: Guía Completa Paso a Paso",
-      "title": "Regularización Autos Chocolate Coahuila 2026 - $2,500 MXN Paso a Paso",
-      "meta": "Cómo regularizar tu auto chocolate en Coahuila 2026: requisitos, costo $2,500 MXN, módulos en Saltillo capital, Saltillo, Ramos Arizpe. Guía completa del Decreto Federal.",
+      "title": "Regularización de Autos Chocolate en Coahuila: Requisitos y Vigencia",
+      "meta": "Regularización de autos chocolate en Coahuila: el decreto federal estuvo vigente hasta el 31/12/2025. Qué pedía, pasos y qué confirmar antes de iniciar.",
       "category": "Tramite",
-      "status_chip": "$2,500 MXN · Trámite federal · Cita previa",
-      "intro": "La <strong>regularización de autos chocolate en Coahuila</strong> es un trámite federal para vehículos de procedencia extranjera. Si tenés un vehículo de procedencia extranjera ingresado al país <strong>antes del 19 de octubre de 2021</strong>, podés legalizarlo de forma federal pagando <strong>$2,500 MXN</strong> en los módulos REPUVE habilitados en Coahuila.<br><br>El Decreto de Regularización fue publicado por el Gobierno Federal y es operado por la Secretaría de Seguridad y Protección Ciudadana (SSPC). Te da <strong>seguridad jurídica</strong>, permite emplacar legalmente en Coahuila, evita decomisos en retenes y te permite circular en todo el país sin riesgo legal.<br><br>En esta guía completa te explicamos desde cero: qué es un auto chocolate, si tu vehículo califica, qué documentos necesitás, cómo pagar, dónde acudir y cómo emplacar después.",
+      "status_chip": "Trámite federal · Decreto vigente hasta el 31/12/2025",
+      "intro": "La <strong>regularización de autos chocolate en Coahuila</strong> es un trámite federal para vehículos de procedencia extranjera. <strong>Importante:</strong> el decreto federal de regularización de vehículos usados de procedencia extranjera estuvo vigente hasta el 31 de diciembre de 2025 (<a href='https://sidof.segob.gob.mx/notas/5777698' rel='noopener nofollow'>DOF, 31/12/2025</a>). Antes de iniciar, confirmá en regularizaauto.sspc.gob.mx si hay un esquema vigente y su costo.<br><br>El Decreto de Regularización fue publicado por el Gobierno Federal y es operado por la Secretaría de Seguridad y Protección Ciudadana (SSPC). Te da <strong>seguridad jurídica</strong>, permite emplacar legalmente en Coahuila, evita decomisos en retenes y te permite circular en todo el país sin riesgo legal.<br><br>En esta guía completa te explicamos desde cero: qué es un auto chocolate, si tu vehículo califica, qué documentos necesitás, cómo pagar, dónde acudir y cómo emplacar después.",
       "sections": [
         {
           "heading": "Qué es un auto chocolate y por qué regularizarlo en Coahuila",
@@ -1752,7 +1739,7 @@
           "heading": "¿Tu auto califica? Requisitos de elegibilidad",
           "body": [
             "El Decreto de Regularización tiene <strong>condiciones específicas de elegibilidad</strong>. No todos los autos importados pueden regularizarse bajo este programa.",
-            "<strong>1. Fecha de ingreso al país:</strong> el vehículo debe haber ingresado a México <strong>antes del 19 de octubre de 2021</strong>. Vehículos posteriores a esa fecha NO califican y deberían pasar por importación definitiva regular con agente aduanal (proceso mucho más caro, $50,000-$150,000 MXN).",
+            "<strong>1. Fecha de ingreso al país:</strong> el vehículo debe haber ingresado a México <strong>antes del 19 de octubre de 2021</strong>. Vehículos posteriores a esa fecha NO califican y deberían pasar por importación definitiva regular con agente aduanal (proceso más caro).",
             "<strong>2. Tipo de vehículo:</strong> califican autos particulares, motocicletas y pickups de uso particular. Vehículos pesados, autobuses y maquinaria especial tienen otros procesos.",
             "<strong>3. Año modelo:</strong> sin restricción de año modelo bajo el Decreto vigente. Aplica para autos de cualquier antigüedad.",
             "<strong>4. Estado físico:</strong> el vehículo debe estar operativo y presentarse físicamente al módulo. Autos en pérdida total o desarmados no califican.",
@@ -1774,7 +1761,7 @@
             "&bull; <strong>Manifiesto firmado en tinta azul</strong>: formato oficial disponible en regularizaauto.sspc.gob.mx. Imprimilo, llenalo a mano con tinta azul (no negra) y firmalo.",
             "&bull; <strong>2 fotografías</strong> a color, una del vidrio frontal con NIV visible (incluir matrícula provisoria si tiene) y otra de la puerta del piloto.",
             "<strong>Pago:</strong>",
-            "&bull; Línea de captura por <strong>$2,500 MXN</strong>.",
+            "&bull; Línea de captura pagada en banco, si hay un esquema vigente.",
             "&bull; Pagada en banco autorizado (HSBC, Banamex, Banorte, BBVA, Santander, Scotiabank).",
             "&bull; Comprobante bancario con sello físico o confirmación de transferencia.",
             "<strong>Cita previa:</strong>",
@@ -1796,13 +1783,13 @@
             "<strong>1. Verificá elegibilidad (10 min):</strong> confirmá que tu auto ingresó al país antes del 19 oct 2021 y tiene Title original.",
             "<strong>2. Creá cuenta en la plataforma (15 min):</strong> entrá a regularizaauto.sspc.gob.mx y registrate con CURP, correo, teléfono.",
             "<strong>3. Llená el formulario (30 min):</strong> datos personales completos + datos del vehículo (NIV de 17 chars, marca, modelo, año, color, datos del motor).",
-            "<strong>4. Generá línea de captura (5 min):</strong> el sistema te devuelve una referencia bancaria de $2,500 MXN.",
+            "<strong>4. Generá línea de captura (5 min):</strong> el sistema te devuelve una referencia bancaria con el monto a pagar.",
             "<strong>5. Pagá en banco (mismo día):</strong> presencial o por app. Guardá el comprobante.",
             "<strong>6. Agendá cita (10 min):</strong> elegí el módulo (Saltillo, Saltillo capital, etc.) y fecha disponible. Imprimí el comprobante.",
             "<strong>7. Preparate para la cita:</strong> imprimí manifiesto, sacá las 2 fotos del vehículo, reuní todos los documentos en una carpeta.",
             "<strong>8. Día de la cita (1-3 horas):</strong> llegá 30 min antes con el vehículo. Personal del REPUVE: verifica documentos → inspecciona el vehículo (NIV físico) → cobra (si no pagaste antes) → instala chip → entrega constancia de inscripción.",
-            "<strong>9. Después de la regularización: emplacar en Saltillo (1-2 semanas):</strong> con la constancia REPUVE, acudí a Control Vehicular del estado a tramitar placas de Coahuila. Costo adicional: $1,800-$2,500 MXN.",
-            "<strong>10. Pagá refrendo del año:</strong> aproximadamente $700 MXN."
+            "<strong>9. Después de la regularización: emplacar en Saltillo (1-2 semanas):</strong> con la constancia REPUVE, acudí a Control Vehicular del estado a tramitar placas de Coahuila. Costo de placas en 2026: <strong>$1,171 MXN</strong> (fuente: Ley de Hacienda de Coahuila, art. 96, ejercicio 2026).",
+            "<strong>10. Pagá refrendo del año:</strong> <strong>$2,441 MXN</strong> (fuente: Ley de Hacienda de Coahuila, art. 96, ejercicio 2026)."
           ]
         },
         {
@@ -1810,7 +1797,7 @@
           "body": [
             "<strong>Error 1: No tener el Title original.</strong> Si compraste un auto chocolate sin Title o solo con 'carta poder', NO podés regularizar. Necesitás el Title legítimo de EE.UU. con endoso a tu nombre o cadena de endosos clara desde el dueño en EE.UU.",
             "<strong>Error 2: NIV alterado o ilegible.</strong> El módulo rechaza inmediatamente. Si tu NIV está deteriorado, acudí primero a un perito de la Fiscalía para que dictamine y emita un documento que respalde la identidad del vehículo.",
-            "<strong>Error 3: Pagar en efectivo a 'gestores'.</strong> Hay personas que ofrecen 'arreglar todo' por $4,000-$8,000 MXN incluyendo el trámite. Si pagás en efectivo a un tercero, no tenés garantía. El trámite real son $2,500 MXN al gobierno, pagados en banco con línea de captura. Hacelo vos.",
+            "<strong>Error 3: Pagar en efectivo a 'gestores'.</strong> Hay personas que ofrecen 'arreglar todo' a cambio de dinero en efectivo. Si pagás en efectivo a un tercero, no tenés garantía. Los pagos oficiales se hacen en banco con línea de captura. Hacelo vos.",
             "<strong>Error 4: No pagar antes de la cita.</strong> El módulo no procesa sin el comprobante bancario previo. Pagá con 24-48h de anticipación para asegurar acreditación.",
             "<strong>Error 5: Llegar tarde a la cita.</strong> Tolerancia típica 15-30 min. Después de ese tiempo perdés el lugar y debés reagendar — y si el módulo es itinerante, puede haber cerrado para cuando consigas nueva cita.",
             "<strong>Error 6: Olvidar el manifiesto firmado.</strong> Es el documento más olvidado. Imprímilo, firmalo en tinta azul y revisalo antes de salir de casa."
@@ -1824,19 +1811,19 @@
         },
         {
           "q": "¿Qué pasa si mi auto ingresó después del 19 de octubre de 2021?",
-          "a": "<strong>No califica</strong> para este programa de regularización. Tu opción es la <strong>importación definitiva con agente aduanal</strong>, que es mucho más cara ($50,000-$150,000 MXN) e implica pago de impuestos de importación, ISAN, IVA, etc. Es viable solo para autos de alto valor."
+          "a": "<strong>No califica</strong> para este programa de regularización. Tu opción es la <strong>importación definitiva con agente aduanal</strong>, que es más cara e implica pago de impuestos de importación, ISAN, IVA, etc. Es viable solo para autos de alto valor."
         },
         {
           "q": "¿Cuánto tiempo total desde el inicio hasta tener placas de Coahuila?",
           "a": "<strong>4-8 semanas en promedio</strong>: 1-2 semanas para conseguir cita y completar regularización federal, 1-2 semanas para emplacar en Control Vehicular del estado. En zonas con alta demanda (Saltillo) puede tardar más."
         },
         {
-          "q": "¿El chip REPUVE viene incluido en los $2,500 MXN?",
+          "q": "¿El chip REPUVE viene incluido en la regularización?",
           "a": "Sí. El día de la cita, después de verificar tus documentos y el vehículo, el módulo instala el chip RFID en tu parabrisas sin costo adicional. Forma parte del proceso de regularización."
         },
         {
           "q": "¿Puedo regularizar una motocicleta chocolate con el mismo trámite?",
-          "a": "Sí. Las motocicletas tienen el mismo proceso, mismo costo ($2,500 MXN) y mismos requisitos. El módulo realiza la inspección y la instalación del chip de la misma manera."
+          "a": "Sí. Las motocicletas tenían el mismo proceso y los mismos requisitos dentro del decreto. El módulo realiza la inspección y la instalación del chip de la misma manera."
         },
         {
           "q": "¿Qué pasa si compré el auto chocolate sin Title?",
@@ -1864,7 +1851,7 @@
       "slug": "chip-repuve",
       "h1": "Chip REPUVE: Que es, Costo, Donde Ponerlo en Saltillo",
       "title": "Chip REPUVE Saltillo - Que es, Costo, Como Obtenerlo (2026)",
-      "meta": "Todo sobre el chip REPUVE: qué es, para qué sirve, costo y dónde se instala en Saltillo. La instalación en módulos REPUVE no tiene costo.",
+      "meta": "Todo sobre el chip REPUVE: qué es, para qué sirve y dónde se instala en Saltillo.",
       "category": "Tramite",
       "status_chip": "Gratuito - Instalacion en modulo",
       "intro": "El <strong>chip REPUVE</strong> es un identificador electronico de radiofrecuencia (RFID) que se coloca en el parabrisas de tu vehiculo para vincularlo al Registro Publico Vehicular. En Saltillo, este chip permite que las antenas instaladas en carreteras y puntos de revision identifiquen tu auto, verifiquen su estatus legal y detecten si tiene reporte de robo. La instalacion del chip es <strong>gratuita</strong> y se realiza en los modulos REPUVE del estado.",
@@ -1957,11 +1944,11 @@
         {
           "heading": "Costos de placas Saltillo 2026",
           "body": [
-            "<strong>Alta de placas nuevas:</strong> aproximadamente $1,800 a $2,500 MXN dependiendo del modelo y año del vehiculo.",
-            "<strong>Reposicion de placa:</strong> $850 MXN aproximadamente (juego de placas) o $450 MXN por una sola placa.",
-            "<strong>Cambio de propietario con cambio de placa:</strong> $1,500 a $2,200 MXN.",
-            "<strong>Baja vehicular:</strong> $250 a $400 MXN.",
-            "Los precios se actualizan anualmente. Verifica en <a href='https://www.coahuila.gob.mx' rel='noopener'>coahuila.gob.mx</a> el costo exacto para tu caso."
+            "<strong>Placas (alta o canje):</strong> <strong>$1,171 MXN</strong> por juego, con vigencia de tres años.",
+            "<strong>Reposición de tarjeta de circulación:</strong> <strong>$153 MXN</strong>.",
+            "<strong>Cambio de propietario:</strong> consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado.",
+            "<strong>Baja de placas:</strong> <strong>$17 MXN</strong>.",
+            "<strong>Fuente:</strong> <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> de Zaragoza, artículo 96 (última reforma publicada en el Periódico Oficial el 30/12/2025, aplicable al ejercicio fiscal 2026), consultada el 11 de diciembre de 2026."
           ]
         },
         {
@@ -1980,7 +1967,7 @@
         },
         {
           "q": "Que pasa si pierdo una placa?",
-          "a": "Debes acudir a Control Vehicular con identificacion oficial, factura/tarjeta de circulacion y pagar la reposicion (~$450 MXN por una placa, $850 MXN por el juego completo)."
+          "a": "Debes acudir a Control Vehicular con identificacion oficial, factura/tarjeta de circulacion y pagar el juego de placas (<strong>$1,171 MXN</strong> en 2026, Ley de Hacienda de Coahuila, art. 96)."
         },
         {
           "q": "Puedo emplacar un auto comprado en otro estado?",
@@ -2026,14 +2013,14 @@
           "body": [
             "Si <strong>perdiste, te robaron o se daño tu tarjeta de circulacion</strong>, debes acudir a Control Vehicular para tramitar reposicion.",
             "<strong>Documentos:</strong> identificacion oficial, factura del vehiculo, denuncia ministerial (si fue robo), CURP, comprobante de domicilio.",
-            "<strong>Costo:</strong> aproximadamente $250 a $400 MXN dependiendo del municipio.",
+            "<strong>Costo:</strong> <strong>$153 MXN</strong> (fuente: Ley de Hacienda de Coahuila, art. 96, ejercicio 2026).",
             "<strong>Tiempo:</strong> el tramite se realiza el mismo dia, demora de 30 minutos a 2 horas."
           ]
         },
         {
           "heading": "Que hacer si me solicitan la tarjeta y no la tengo",
           "body": [
-            "Si manejas sin tarjeta de circulacion, en Saltillo puedes recibir una multa de aproximadamente $1,500 a $3,000 MXN (varia por municipio).",
+            "Manejar sin tarjeta de circulación puede ser motivo de multa; el monto lo fija el reglamento de tránsito aplicable.",
             "Para evitarlo: guarda una copia digital de tu tarjeta en tu telefono (aunque no sustituye el documento original).",
             "En caso de detencion, explica al oficial que la tarjeta esta en tramite y muestra la denuncia o comprobante."
           ]
@@ -2080,7 +2067,7 @@
             "<strong>CURP</strong> de comprador y vendedor.",
             "<strong>Comprobante de domicilio</strong> reciente del nuevo propietario (luz, agua, predial).",
             "<strong>Constancia REPUVE</strong> que muestre que el vehiculo no tiene reporte de robo.",
-            "<strong>Pago de derechos</strong> de Control Vehicular ($1,500 a $2,200 MXN dependiendo el caso).",
+            "<strong>Pago de derechos</strong> de control vehicular: consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado.",
             "<strong>Refrendo vehicular</strong> al corriente (si hay adeudos, deben pagarse antes)."
           ]
         },
@@ -2112,7 +2099,7 @@
         },
         {
           "q": "Cuanto cuesta el cambio de propietario en Saltillo?",
-          "a": "Entre $1,500 y $2,200 MXN dependiendo del modelo, año del vehiculo y si requiere cambio de placas. Adicionales: refrendo pendiente, multas atrasadas."
+          "a": "Consultá el monto vigente en la <a href='https://www.congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa25.pdf' rel='noopener nofollow'>Ley de Hacienda para el Estado de Coahuila</a> (artículo 96) o en la Secretaría de Finanzas del estado. Además, si hay refrendo pendiente o multas atrasadas, se pagan antes."
         },
         {
           "q": "Necesito la factura original o sirve copia?",
@@ -2120,7 +2107,7 @@
         },
         {
           "q": "Y si compre un auto chocolate, como hago el cambio de propietario?",
-          "a": "Primero debes regularizar el auto chocolate via REPUVE ($2,500 MXN). Una vez emitida la constancia y emplacado, ya puedes realizar el cambio de propietario normal. Ver <a href='/regularizacion-autos-chocolate/'>regularizacion autos chocolate</a>."
+          "a": "Primero debes regularizar el auto chocolate si hay un esquema vigente (el decreto federal estuvo vigente hasta el 31/12/2025). Una vez emitida la constancia y emplacado, ya puedes realizar el cambio de propietario normal. Ver <a href='/regularizacion-autos-chocolate/'>regularizacion autos chocolate</a>."
         }
       ]
     },
@@ -2130,7 +2117,7 @@
       "title": "Baja Vehicular Saltillo - Requisitos y Costos (2026)",
       "meta": "Como hacer la baja vehicular en Saltillo: requisitos, costos, casos de robo, siniestro, exportacion. Guia 2026 de Control Vehicular Saltillo.",
       "category": "Tramite",
-      "status_chip": "$250-400 MXN",
+      "status_chip": "Baja de placas: $17 MXN",
       "intro": "La <strong>baja vehicular en Saltillo</strong> es el tramite por el cual das de baja oficialmente tu vehiculo del padron de Control Vehicular del estado. Se realiza cuando el auto fue robado, siniestrado total, vendido fuera del pais o quieres dejar de pagar refrendo definitivamente. Es un tramite importante porque libera al propietario de obligaciones fiscales y legales sobre el vehiculo.",
       "sections": [
         {
@@ -2170,7 +2157,7 @@
         {
           "heading": "Costo y tiempo",
           "body": [
-            "<strong>Costo:</strong> entre $250 y $400 MXN. Si hay multas o refrendo pendiente, debes pagarlos previamente.",
+            "<strong>Costo:</strong> <strong>$17 MXN (baja de placas)</strong> (fuente: Ley de Hacienda de Coahuila, art. 96, ejercicio 2026). Si hay multas o refrendo pendiente, debés pagarlos previamente.",
             "<strong>Tiempo:</strong> el tramite se completa el mismo dia, en aproximadamente 1 a 3 horas.",
             "Una vez dado de baja, el vehiculo ya no genera pagos anuales de refrendo."
           ]
@@ -2307,9 +2294,9 @@
         {
           "heading": "Servicios de pago con historial completo",
           "body": [
-            "<strong>Carfax Mexico:</strong> reporte detallado por aproximadamente $200-400 MXN. Incluye historial de propietarios, accidentes, kilometraje reportado, garantia, recall del fabricante.",
+            "<strong>Carfax Mexico:</strong> reporte detallado (servicio de pago). Incluye historial de propietarios, accidentes, kilometraje reportado, garantia, recall del fabricante.",
             "<strong>AutoCheck Mexico:</strong> similar a Carfax, precio comparable.",
-            "<strong>Verifika.mx:</strong> servicio mexicano con reportes desde $150 MXN.",
+            "<strong>Verifika.mx:</strong> servicio mexicano con reportes de pago.",
             "<strong>Servicios bancarios:</strong> algunos bancos ofrecen reportes vehiculares antes de financiar autos usados.",
             "Estos servicios obtienen datos de aseguradoras, talleres autorizados, autoridades de transito y otras fuentes."
           ]
@@ -2387,7 +2374,7 @@
           "heading": "Costo y tiempo",
           "body": [
             "<strong>Primera emision:</strong> incluida en el tramite de inscripcion (gratis o con el costo del programa al que aplique).",
-            "<strong>Reposicion:</strong> tipicamente gratuita en el modulo. Algunos cobran $50-100 MXN por la impresion.",
+            "<strong>Reposicion:</strong> confirmá en el módulo REPUVE si tiene costo.",
             "<strong>Tiempo:</strong> el dia mismo, demora 20-40 minutos en oficina."
           ]
         }
@@ -2441,7 +2428,7 @@
             "<strong>Precio muy por debajo del mercado</strong> (30-50% menos). Si suena demasiado bueno, probablemente lo es.",
             "<strong>El vendedor tiene prisa, no quiere acompañarte a Control Vehicular,</strong> o pide pago inmediato en efectivo.",
             "<strong>Reporte de robo aparece en REPUVE.</strong> NO COMPRES.",
-            "<strong>Auto chocolate sin regularizar.</strong> Aunque cueste $80,000 menos, el riesgo legal y juridico no vale la pena.",
+            "<strong>Auto chocolate sin regularizar.</strong> Aunque sea más barato, el riesgo legal y juridico no vale la pena.",
             "<strong>El vehiculo no tiene placas o tiene placas de otro estado.</strong> Investiga por que."
           ]
         },
@@ -2462,7 +2449,7 @@
           "body": [
             "<strong>Si tiene reporte de robo:</strong> presenta denuncia inmediata. Eres victima de fraude. El vehiculo sera decomisado.",
             "<strong>Si la factura era clonada:</strong> tambien denuncia. Reune toda la evidencia (mensajes, recibos, testigos).",
-            "<strong>Si es auto chocolate no regularizado:</strong> debes regularizarlo tu (pagando $2,500 MXN), o intentar revertir la compra si es posible.",
+            "<strong>Si es auto chocolate no regularizado:</strong> debes regularizarlo tu (si hay un esquema vigente), o intentar revertir la compra si es posible.",
             "<strong>Recuerda:</strong> la PROFECO y la Fiscalia pueden ayudarte si fuiste victima de fraude. Tener documentacion clara facilita estos casos."
           ]
         }
@@ -2482,7 +2469,7 @@
         },
         {
           "q": "Vale la pena comprar un auto chocolate sin regularizar mas barato?",
-          "a": "Generalmente NO. El ahorro inicial se pierde en riesgo legal (decomiso), imposibilidad de emplacar, multas, dificultad para vender despues. Compra solo autos ya regularizados o paga la regularizacion ($2,500 MXN)."
+          "a": "Generalmente NO. El ahorro inicial se pierde en riesgo legal (decomiso), imposibilidad de emplacar, multas, dificultad para vender despues. Compra solo autos ya regularizados o ya regularizados por su dueño."
         }
       ]
     },
@@ -2602,7 +2589,7 @@
         },
         {
           "q": "Vale la pena hacer una verificacion mecanica profesional?",
-          "a": "ABSOLUTAMENTE SI. $500-1500 MXN bien invertidos: un mecanico profesional detecta fallas ocultas que ahorran miles de pesos. Hazlo ANTES de pagar."
+          "a": "ABSOLUTAMENTE SI. Es dinero bien invertido: un mecanico profesional detecta fallas ocultas que ahorran miles de pesos. Hazlo ANTES de pagar."
         }
       ]
     }
