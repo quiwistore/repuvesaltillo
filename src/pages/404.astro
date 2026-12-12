@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Página no encontrada" description="La página que buscás no existe o cambió de dirección." noindex={true} canonical={new URL("/404.html", Astro.site).href}>
+  <div class="container" style="padding-top:var(--space-8);padding-bottom:var(--space-8);max-width:720px">
+    <h1>Página no encontrada</h1>
+    <p class="lede">La página que buscás no existe o cambió de dirección.</p>
+    <ul>
+      <li><a href="/">Inicio</a></li>
+      <li><a href="/consulta-ciudadana/">Cómo consultar el REPUVE</a></li>
+      <li><a href="/oficinas/">Oficinas</a></li>
+      <li><a href="/requisitos/">Requisitos</a></li>
+      <li><a href="/preguntas-frecuentes/">Preguntas frecuentes</a></li>
+    </ul>
+  </div>
+</Base>

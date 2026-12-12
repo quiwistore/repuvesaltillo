@@ -34,12 +34,7 @@ schemaArray.unshift({
   "@type": "WebSite",
   "name": siteName,
   "url": Astro.site?.href,
-  "inLanguage": "es-MX",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": `${Astro.site?.href}buscar/?q={search_term_string}`,
-    "query-input": "required name=search_term_string"
-  }
+  "inLanguage": "es-MX"
 });
 ---
 <!DOCTYPE html>

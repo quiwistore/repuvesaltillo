@@ -108,7 +108,7 @@
       "meta": "Guía de la consulta ciudadana del REPUVE en Coahuila: qué datos tener (placa, NIV o folio), cómo usar el portal y qué significa cada resultado.",
       "category": "Consulta",
       "status_chip": "Guía paso a paso · Portal del REPUVE",
-      "intro": "La <strong>consulta ciudadana del REPUVE en Coahuila</strong> es el servicio gratuito más importante para verificar el estatus legal de cualquier vehículo registrado en México. Ya sea que estés a punto de comprar un auto usado en Saltillo capital, Saltillo capital o cualquier otro municipio del estado, esta consulta te dice <strong>en menos de 2 minutos</strong> si el vehículo tiene reporte de robo, restricciones legales o si está limpio para ser transferido a tu nombre. <br><br>El servicio lo opera la Secretaría Ejecutiva del Sistema Nacional de Seguridad Pública (SESNSP), organismo federal del Gobierno de México que mantiene la base de datos nacional vehicular. <strong>La consulta es 100% gratuita, sin registro y disponible 24/7.</strong> Si alguien te cobra por hacerla, es un fraude — denúncialo.",
+      "intro": "La <strong>consulta ciudadana del REPUVE en Coahuila</strong> es el servicio gratuito más importante para verificar el estatus legal de cualquier vehículo registrado en México. Ya sea que estés a punto de comprar un auto usado en Saltillo o en cualquier otro municipio de Coahuila, esta consulta te dice <strong>en menos de 2 minutos</strong> si el vehículo tiene reporte de robo, restricciones legales o si está limpio para ser transferido a tu nombre. <br><br>El servicio lo opera la Secretaría Ejecutiva del Sistema Nacional de Seguridad Pública (SESNSP), organismo federal del Gobierno de México que mantiene la base de datos nacional vehicular. <strong>La consulta es 100% gratuita, sin registro y disponible 24/7.</strong> Si alguien te cobra por hacerla, es un fraude — denúncialo.",
       "sections": [
         {
           "heading": "Qué es la consulta ciudadana del REPUVE",
@@ -157,7 +157,7 @@
             "<strong>1. Esperá 15-30 minutos y reintentá.</strong> La mayoría de las caídas son temporales.",
             "<strong>2. Probá desde otro navegador o dispositivo.</strong> A veces el problema es de caché o cookies. Probá en modo incógnito.",
             "<strong>3. Llamá a la línea nacional REPUVE: <a href='tel:8007378831'>800 737 8831</a></strong> (800 REPUVE 1). Atención gratuita 24 horas. El operador puede hacer la consulta por vos y darte el resultado verbalmente.",
-            "<strong>4. Acudí personalmente a la oficina REPUVE más cercana.</strong> En Saltillo tenés 2 oficinas: capital, Saltillo capital, Ramos Arizpe, Delicias, Arteaga, General Cepeda y Camargo. Ver <a href='/oficinas/'>directorio completo</a>.",
+            "<strong>4. Acudí personalmente a una oficina de trámite vehicular.</strong> Las de Saltillo están en el <a href='/oficinas/'>directorio de oficinas</a>, con dirección y horario.",
             "<strong>5. Consulta en gob.mx</strong>: la página informativa <a href='https://www.gob.mx/sesnsp/acciones-y-programas/consulta-ciudadana-del-registro-publico-vehicular-repuve'>gob.mx/sesnsp</a> está alojada en infraestructura distinta y suele estar siempre disponible. Desde ahí podés acceder al portal de consulta."
           ]
         },
@@ -411,7 +411,7 @@
       "meta": "Cómo agendar tu cita REPUVE en Coahuila paso a paso. Plataforma oficial, requisitos, qué hacer si no hay cupo. Citas para regularización, inscripción y chip vehicular. Guía 2026.",
       "category": "Tramite",
       "status_chip": "Cita previa obligatoria · Online · Gratis",
-      "intro": "Agendar una <strong>cita REPUVE en Coahuila</strong> es el paso obligatorio antes de acudir a cualquier oficina para hacer trámites presenciales. Sin cita previa, no te atenderán. La plataforma oficial es <strong>regularizaauto.sspc.gob.mx</strong> (para regularización de autos chocolate) y está disponible 24/7.<br><br>En Coahuila, las citas se reservan principalmente para 3 tipos de trámites: <strong>regularización de autos chocolate</strong> (el más demandado, especialmente en Saltillo capital por la industria automotriz local), <strong>inscripción al REPUVE</strong> de vehículos nuevos o usados, y <strong>instalación/reposición del chip REPUVE</strong>. Las consultas ciudadanas son online y no requieren cita.<br><br>Las citas se llenan rápido — especialmente en módulos itinerantes — por lo que conviene agendar apenas se abra cada periodo.",
+      "intro": "Agendar una <strong>cita REPUVE en Coahuila</strong> es el paso obligatorio antes de acudir a cualquier oficina para hacer trámites presenciales. Sin cita previa, no te atenderán. La plataforma oficial es <strong>regularizaauto.sspc.gob.mx</strong> (para regularización de autos chocolate) y está disponible 24/7.<br><br>En Coahuila, las citas se reservan principalmente para 3 tipos de trámites: <strong>regularización de autos chocolate</strong>, <strong>inscripción al REPUVE</strong> de vehículos nuevos o usados, y <strong>instalación/reposición del chip REPUVE</strong>. Las consultas ciudadanas son online y no requieren cita.<br><br>Las citas se llenan rápido — especialmente en módulos itinerantes — por lo que conviene agendar apenas se abra cada periodo.",
       "sections": [
         {
           "heading": "Plataforma oficial para agendar citas REPUVE en Coahuila",
@@ -429,7 +429,7 @@
             "<strong>2. Llenás el formulario con datos del vehículo:</strong> NIV (17 caracteres), marca, modelo, año, color, placas si tiene. Datos personales: nombre completo, CURP, ID oficial, comprobante de domicilio.",
             "<strong>3. Generá la línea de captura</strong> ($2,500 MXN si es regularización; otros trámites pueden ser gratuitos). Te aparece una referencia bancaria.",
             "<strong>4. Pagá en banco autorizado:</strong> HSBC, Banamex, Banorte, BBVA, Santander, Scotiabank. Podés pagar en sucursal, app o transferencia. <strong>Conservá el comprobante de pago</strong> — lo necesitás el día de la cita.",
-            "<strong>5. Elegí el módulo donde vas a acudir</strong>: en Coahuila podés elegir entre Saltillo capital, Saltillo capital (varios módulos), Ramos Arizpe, Delicias, Parral, General Cepeda o Camargo. Cuidado: no todos los módulos están operativos todo el año (los itinerantes abren por temporadas).",
+            "<strong>5. Elegí el módulo donde vas a acudir</strong>: el sistema muestra los módulos disponibles en Coahuila. Cuidado: no todos los módulos están operativos todo el año (los itinerantes abren por temporadas).",
             "<strong>6. Seleccioná fecha y hora.</strong> El sistema muestra solo los slots disponibles. <strong>Las citas se llenan rápido</strong>, especialmente en Saltillo capital.",
             "<strong>7. Confirmá la cita.</strong> Recibís un correo con los detalles. <strong>Imprimí el comprobante</strong> o guardalo en tu celular — lo presentarás el día del trámite."
           ]
@@ -959,44 +959,35 @@
       "slug": "horarios",
       "h1": "Horarios REPUVE Saltillo",
       "title": "Horarios REPUVE Saltillo 2026 - Oficinas y Atención al Público",
-      "meta": "Horarios actualizados de todas las oficinas REPUVE en Saltillo. Saltillo capital, Saltillo capital, Ramos Arizpe, Delicias y más. Atención al público 2026.",
+      "meta": "Horarios de las oficinas de trámite vehicular en Saltillo: días y horas de atención por oficina, días festivos y atención telefónica del REPUVE. 2026.",
       "category": "Información",
       "status_chip": "Horarios por oficina del estado",
       "intro": "Los <strong>horarios de las oficinas REPUVE en Saltillo</strong> varían ligeramente según el municipio. La mayoría atiende de lunes a viernes en horario de mañana hasta media tarde. Aquí tienes el detalle de cada oficina del estado para que planifiques tu visita correctamente. <strong>Importante</strong>: estos horarios pueden cambiar en días festivos o por jornadas especiales.",
       "sections": [
         {
-          "heading": "Horario REPUVE Saltillo Capital",
+          "heading": "Horario Saltillo (Centro de Recaudación)",
           "body": [
-            "<strong>Lunes a Viernes:</strong> 08:00 a 17:00 horas",
+            "<strong>Lunes a viernes:</strong> 08:30 a 15:30 horas",
             "<strong>Sábados:</strong> Cerrado",
             "<strong>Domingos:</strong> Cerrado",
-            "Dirección: Carretera a Torreón Km. 25, Cd. Satélite Norte, 25140 Saltillo",
-            "Ver <a href='/oficinas/centro-recaudacion-saltillo/'>oficina REPUVE Saltillo capital</a>"
+            "Dirección: Bv. Venustiano Carranza s/n, Centro, 25000 Saltillo, Coah., México",
+            "Ver <a href='/oficinas/centro-recaudacion-saltillo/'>ficha de la oficina</a>"
           ]
         },
         {
-          "heading": "Horario REPUVE Saltillo capital",
+          "heading": "Horario Saltillo (Registro Estatal de Trámites)",
           "body": [
-            "<strong>Lunes a Viernes:</strong> 08:00 a 15:00 horas",
-            "<strong>Sábados:</strong> 08:00 a 13:00 horas (algunos módulos)",
+            "<strong>Lunes a viernes:</strong> 09:00 a 15:00 horas",
+            "<strong>Sábados:</strong> Cerrado",
             "<strong>Domingos:</strong> Cerrado",
-            "<strong>Módulos itinerantes</strong>: horarios varían según ubicación",
-            "Ver <a href='/oficinas/centro-recaudacion-saltillo/'>oficinas REPUVE Saltillo capital</a>"
-          ]
-        },
-        {
-          "heading": "Horario REPUVE Ramos Arizpe, Delicias, Parral y otras ciudades",
-          "body": [
-            "<strong>Lunes a Viernes:</strong> 08:00 a 15:00 horas",
-            "<strong>Fines de semana:</strong> Cerrado",
-            "Cierran <strong>1 hora antes</strong> los viernes en algunos casos",
-            "Ver todas las <a href='/ubicacion/'>oficinas REPUVE Saltillo</a>"
+            "Dirección: Bv. Fundadores, Saltillo, Coah., México",
+            "Ver <a href='/oficinas/registro-estatal-tramites/'>ficha de la oficina</a>"
           ]
         },
         {
           "heading": "Días festivos y cierres especiales",
           "body": [
-            "Las oficinas <strong>NO atienden</strong> en estos días: 1 de enero, primer lunes de febrero (Día de la Constitución), tercer lunes de marzo (Natalicio de Juárez), Jueves y Viernes Santo, 1 de mayo (Día del Trabajo), 16 de septiembre (Independencia), tercer lunes de noviembre (Revolución), 25 de diciembre.",
+            "Las oficinas <strong>NO atienden</strong> en estos días: 1 de enero, primer lunes de febrero (Día de la Constitución), tercer lunes de marzo (feriado del 21 de marzo), Jueves y Viernes Santo, 1 de mayo (Día del Trabajo), 16 de septiembre (Independencia), tercer lunes de noviembre (Revolución), 25 de diciembre.",
             "El día previo a estos festivos a veces hay horario reducido. <strong>Verifica antes de ir</strong>.",
             "También hay cierres por mantenimiento del sistema, generalmente anunciados con anticipación en las redes oficiales."
           ]
@@ -1017,7 +1008,7 @@
         },
         {
           "q": "¿Atienden los sábados en alguna oficina de Saltillo?",
-          "a": "Solo algunos módulos en <strong>Saltillo capital</strong> atienden sábados por la mañana. El resto de oficinas del estado cierra los sábados y domingos. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalles de Saltillo capital</a>."
+          "a": "Según los horarios publicados, las oficinas de Saltillo de este directorio no atienden sábados ni domingos. Revisá la <a href='/oficinas/'>ficha de cada oficina</a> antes de ir."
         },
         {
           "q": "¿Cómo saber si hubo cambios de horario por contingencia?",
@@ -1029,7 +1020,7 @@
       "slug": "telefono",
       "h1": "Teléfonos REPUVE Saltillo",
       "title": "Teléfonos REPUVE Saltillo - Contacto y Atención Ciudadana",
-      "meta": "Teléfonos oficiales de REPUVE en Saltillo. Línea nacional 800-REPUVE, oficinas locales en Saltillo capital, Saltillo capital y otras ciudades del estado.",
+      "meta": "Teléfonos del REPUVE para Saltillo: línea nacional 800 737 8831, teléfonos de las oficinas de trámite vehicular y números para reportar un robo.",
       "category": "Información",
       "status_chip": "Líneas de atención oficiales",
       "intro": "Los <strong>teléfonos oficiales de REPUVE en Saltillo</strong> incluyen una línea nacional gratuita y números directos de cada oficina del estado. Aquí tienes el directorio completo para que contactes la dependencia correcta según tu necesidad: consultas, reportes, citas, o seguimiento de trámites.",
@@ -1045,15 +1036,10 @@
           ]
         },
         {
-          "heading": "Teléfonos por oficina en Saltillo",
+          "heading": "Teléfonos de las oficinas en Saltillo",
           "body": [
-            "<strong>Saltillo Capital</strong>: 844 698 1700 ext. 14341 y 14343",
-            "<strong>Saltillo capital</strong>: 656 737 0000",
-            "<strong>Ramos Arizpe</strong>: 625 582 0000",
-            "<strong>Delicias</strong>: 639 472 0000",
-            "<strong>Arteaga</strong>: 627 522 0000",
-            "<strong>General Cepeda</strong>: 636 694 0000",
-            "<strong>Camargo</strong>: 648 462 0000"
+            "<strong>Saltillo (Centro de Recaudación)</strong>: 844 698 1700. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver ficha</a>",
+            "<strong>Saltillo (Registro Estatal de Trámites)</strong>: 844 698 1700. <a href='/oficinas/registro-estatal-tramites/'>Ver ficha</a>"
           ]
         },
         {
@@ -1068,11 +1054,7 @@
         {
           "heading": "Otros contactos útiles",
           "body": [
-            "<strong>Recaudación de Rentas Coahuila</strong> (pagos vehiculares): 844 698 1700",
-            "<strong>SEDESOL Coahuila</strong> (programa autos chocolate): 844 698 1700",
-            "<strong>Tránsito Municipal Saltillo</strong>: 844 698 0000",
-            "<strong>Tránsito Municipal Saltillo capital</strong>: 656 737 0000",
-            "<strong>Profeco Coahuila</strong>: 800 468 8722"
+            "<strong>Profeco</strong> (Teléfono del Consumidor): 800 468 8722"
           ]
         }
       ],
@@ -1095,37 +1077,30 @@
       "slug": "ubicacion",
       "h1": "Ubicación REPUVE Saltillo",
       "title": "Ubicación Oficinas REPUVE Saltillo - Direcciones y Mapas 2026",
-      "meta": "Ubicación de todas las oficinas REPUVE en Saltillo: Saltillo capital, Saltillo capital, Ramos Arizpe, Delicias, Parral y más. Direcciones exactas con mapas.",
+      "meta": "Ubicación de las oficinas de trámite vehicular en Saltillo: direcciones, teléfonos y la ficha de cada oficina con mapa.",
       "category": "Información",
       "status_chip": "2 oficinas en Saltillo",
-      "intro": "Las <strong>oficinas REPUVE en Saltillo</strong> están distribuidas estratégicamente en las principales ciudades del estado para facilitar los trámites vehiculares. El estado cuenta con sedes en la capital, Saltillo capital (con varios módulos), Ramos Arizpe, Delicias, Arteaga, General Cepeda y Camargo. Aquí tienes el directorio completo con direcciones exactas y mapas.",
+      "intro": "Estas son las <strong>oficinas de trámite vehicular en Saltillo</strong> de nuestro directorio, con su dirección y la ficha de cada una con mapa y horario. El Gobierno del Estado de Coahuila también puede habilitar módulos temporales: confirmá antes de ir.",
       "sections": [
         {
-          "heading": "Oficinas REPUVE en Saltillo por ciudad",
+          "heading": "Oficinas en Saltillo",
           "body": [
-            "<strong>Saltillo (Capital)</strong>: Carretera a Torreón Km. 25, Cd. Satélite Norte, 31074. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalle</a>",
-            "<strong>Saltillo capital</strong>: Bld. Oscar Flores 3920, Partido Iglesias, 32528 (más módulos). <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalle</a>",
-            "<strong>Ramos Arizpe</strong>: Av. 16 de Septiembre y Calle 5a Norte, Centro, 31500. <a href='/oficinas/'>Ver detalle</a>",
-            "<strong>Delicias</strong>: Av. 6a Sur y Calle Mariano Matamoros, Centro, 33000. <a href='/oficinas/'>Ver detalle</a>",
-            "<strong>Arteaga</strong>: Av. Independencia 56, Centro, 33800. <a href='/oficinas/'>Ver detalle</a>",
-            "<strong>General Cepeda</strong>: Av. Constitución y Calle 16, Centro, 31700. <a href='/oficinas/'>Ver detalle</a>",
-            "<strong>Ciudad Camargo</strong>: Blvd. González Ortega 1124, Centro, 33700. <a href='/oficinas/'>Ver detalle</a>"
+            "<strong>Saltillo (Centro de Recaudación)</strong>: Bv. Venustiano Carranza s/n, Centro, 25000 Saltillo, Coah., México. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalle</a>",
+            "<strong>Saltillo (Registro Estatal de Trámites)</strong>: Bv. Fundadores, Saltillo, Coah., México. <a href='/oficinas/registro-estatal-tramites/'>Ver detalle</a>"
           ]
         },
         {
           "heading": "Cómo elegir qué oficina visitar",
           "body": [
             "<strong>Por cercanía</strong>: visita la oficina del municipio donde vives o el más cercano para evitar desplazamientos largos",
-            "<strong>Por demanda</strong>: en general, Ramos Arizpe, Delicias y Parral tienen menos demanda que la capital y Juárez, lo que significa menores tiempos de espera",
-            "<strong>Por trámite</strong>: la <a href='/regularizacion-autos-chocolate/'>regularización de autos chocolate</a> es más ágil en Saltillo capital y General Cepeda (frontera). Cambios de propietario y consultas son iguales en todas",
-            "<strong>Por horario</strong>: si necesitas atención en sábado, solo Saltillo capital ofrece algunos módulos abiertos"
+            "<strong>Por trámite</strong>: la <a href='/regularizacion-autos-chocolate/'>regularización de autos chocolate</a> se agenda en regularizaauto.sspc.gob.mx, que muestra los módulos habilitados. Para otros trámites, confirmá en la ficha de la oficina qué atiende",
+            "<strong>Por horario</strong>: revisá el horario en la ficha de cada oficina; las de este directorio no abren fines de semana"
           ]
         },
         {
           "heading": "Módulos itinerantes en Saltillo",
           "body": [
             "Además de las oficinas fijas, en Saltillo operan <strong>módulos REPUVE itinerantes</strong> que llegan periódicamente a poblaciones más pequeñas para facilitar la regularización vehicular.",
-            "Estos módulos son comunes en municipios como <strong>Madera, Casas Grandes, Saucillo, Aldama, Janos, Ojinaga</strong> y otros donde la población no tiene fácil acceso a las oficinas fijas.",
             "Las fechas y ubicaciones se anuncian con anticipación en las redes oficiales del Gobierno del Estado y a través del 800 737 8831."
           ]
         }
@@ -1136,12 +1111,12 @@
           "a": "Sí. No tienes que ir necesariamente a la oficina del municipio donde está registrado tu vehículo. Puedes acudir a cualquier oficina REPUVE en Saltillo, eligiendo la más conveniente para ti."
         },
         {
-          "q": "¿Cuál es la oficina REPUVE más cercana a la frontera con Estados Unidos?",
-          "a": "<strong>Saltillo capital</strong> es la oficina con presencia más fuerte en frontera, con múltiples módulos distribuidos por la ciudad. <a href='/oficinas/'>General Cepeda</a> también atiende a quienes residen cerca de la frontera por la región noroeste."
+          "q": "¿Cuál es la oficina más cercana a mi domicilio en Saltillo?",
+          "a": "Revisá el <a href='/oficinas/'>directorio de oficinas</a>: cada ficha tiene la dirección y el mapa para calcular la distancia desde tu domicilio."
         },
         {
           "q": "¿Las oficinas tienen estacionamiento?",
-          "a": "Sí, todas las oficinas REPUVE de Saltillo cuentan con estacionamiento, en muchos casos gratuito. La oficina de la capital tiene amplio estacionamiento y la de Saltillo capital tiene espacios en cada módulo."
+          "a": "Depende de la oficina. Antes de ir, revisá la ubicación en la ficha de cada oficina y, si vas en auto, considerá estacionamiento en la zona."
         }
       ]
     },
@@ -1149,40 +1124,25 @@
       "slug": "como-llegar",
       "h1": "Cómo Llegar a REPUVE Saltillo",
       "title": "Cómo Llegar a REPUVE Saltillo - Mapa y Transporte Público",
-      "meta": "Cómo llegar a las oficinas REPUVE en Saltillo. Indicaciones por auto y transporte público para Saltillo capital, Saltillo capital y otras oficinas del estado.",
+      "meta": "Cómo llegar a las oficinas de trámite vehicular en Saltillo: direcciones, mapa en la ficha de cada oficina y consejos para tu visita.",
       "category": "Información",
       "status_chip": "Mapa y transporte",
-      "intro": "Llegar a las <strong>oficinas REPUVE en Saltillo</strong> es fácil si conoces las opciones de transporte. La mayoría están ubicadas en zonas céntricas o avenidas principales bien comunicadas. Aquí te damos rutas en auto y transporte público para las dos oficinas más visitadas: Saltillo capital y Saltillo capital. Para el resto consulta nuestra <a href='/ubicacion/'>guía completa de ubicaciones</a>.",
+      "intro": "Llegar a las <strong>oficinas de trámite vehicular en Saltillo</strong> es más fácil si revisás antes la dirección y el mapa. Abajo tenés las direcciones; en la ficha de cada oficina está el mapa para trazar la ruta en auto o en transporte público. Para más detalle consultá la <a href='/ubicacion/'>guía de ubicaciones</a>.",
       "sections": [
         {
-          "heading": "Cómo llegar a REPUVE Saltillo Capital",
+          "heading": "Cómo llegar a Saltillo (Centro de Recaudación)",
           "body": [
-            "<strong>Dirección</strong>: Carretera a Torreón Km. 25, Cd. Satélite Norte, 25140 Saltillo, Coahuila",
-            "<strong>En auto desde el centro</strong>: toma la Av. Tecnológico hacia el sur, luego Carretera a Torreón hacia el oeste. Tiempo aproximado: 15-20 minutos.",
-            "<strong>En auto desde la zona norte</strong>: usa Periférico de la Juventud hasta entronque con Carretera a Torreón. Tiempo: 25-30 minutos.",
-            "<strong>Transporte público</strong>: rutas de camiones urbanos 'Ávalos' o 'Universidad' tienen parada cercana.",
-            "<strong>Estacionamiento</strong>: gratuito en las instalaciones, capacidad amplia."
+            "<strong>Dirección</strong>: Bv. Venustiano Carranza s/n, Centro, 25000 Saltillo, Coah., México",
+            "<strong>Mapa y ruta</strong>: en la <a href='/oficinas/centro-recaudacion-saltillo/'>ficha de la oficina</a> está el mapa para abrirlo en tu app de navegación.",
+            "<strong>Teléfono</strong>: 844 698 1700"
           ]
         },
         {
-          "heading": "Cómo llegar a REPUVE Saltillo capital",
+          "heading": "Cómo llegar a Saltillo (Registro Estatal de Trámites)",
           "body": [
-            "<strong>Dirección principal</strong>: Bld. Oscar Flores 3920, Partido Iglesias, 32528 Saltillo capital",
-            "<strong>Otros módulos</strong>: Mitla (Av. Mitla), Zaragoza (Calle Zaragoza), Pueblito Mexicano, El Paseo",
-            "<strong>En auto</strong>: el Boulevard Oscar Flores conecta gran parte de la ciudad; ubica el módulo más cercano a tu zona",
-            "<strong>Transporte público</strong>: rutas de camión que circulan por Oscar Flores o por las avenidas donde están los módulos",
-            "<strong>Estacionamiento</strong>: gratuito en cada módulo",
-            "<strong>Recomendación</strong>: el módulo Mitla es el más concurrido (concentra 50% de los trámites). Si puedes, elige otro módulo para menor espera."
-          ]
-        },
-        {
-          "heading": "Cómo llegar a las otras oficinas del estado",
-          "body": [
-            "<strong>Ramos Arizpe</strong>: <a href='/oficinas/'>Av. 16 de Septiembre y Calle 5a Norte</a>, en el Centro. Acceso fácil por la Carretera 57 Saltillo-Monterrey.",
-            "<strong>Delicias</strong>: <a href='/oficinas/'>Av. 6a Sur y Mariano Matamoros</a>, Centro. A 15 minutos del centro histórico.",
-            "<strong>Arteaga</strong>: <a href='/oficinas/'>Av. Independencia 56</a>, Centro. Cerca de la Catedral.",
-            "<strong>General Cepeda</strong>: <a href='/oficinas/'>Av. Constitución y Calle 16</a>, Centro.",
-            "<strong>Camargo</strong>: <a href='/oficinas/'>Blvd. González Ortega 1124</a>, Centro."
+            "<strong>Dirección</strong>: Bv. Fundadores, Saltillo, Coah., México",
+            "<strong>Mapa y ruta</strong>: en la <a href='/oficinas/registro-estatal-tramites/'>ficha de la oficina</a> está el mapa para abrirlo en tu app de navegación.",
+            "<strong>Teléfono</strong>: 844 698 1700"
           ]
         },
         {
@@ -1203,7 +1163,7 @@
         },
         {
           "q": "¿Puedo ir en taxi o Uber a la oficina?",
-          "a": "Sí, sin problema. Ambas opciones funcionan en Saltillo capital y Saltillo capital. Para las otras ciudades el servicio puede ser limitado, así que considera contar con auto propio o transporte público."
+          "a": "Sí. En Saltillo funcionan taxis y apps de transporte. Usá la dirección de la ficha de la oficina como destino."
         },
         {
           "q": "¿Cuánto tiempo de estacionamiento puedo usar?",
@@ -1382,7 +1342,7 @@
             "<strong>En línea</strong>: portal de Recaudación de Rentas con tarjeta débito/crédito",
             "<strong>En banco</strong>: con línea de captura impresa, en BBVA, Santander, Banamex, HSBC, Banorte",
             "<strong>En OXXO</strong>: con línea de captura (cobro $11 adicionales)",
-            "<strong>Presencial</strong>: en oficinas de Recaudación de Rentas Saltillo o Juárez",
+            "<strong>Presencial</strong>: en las oficinas de recaudación del Gobierno del Estado de Coahuila",
             "<strong>Conserva el comprobante</strong> de pago — lo necesitarás si te detienen las autoridades"
           ]
         },
@@ -1409,7 +1369,7 @@
         },
         {
           "q": "¿Las multas de Saltillo capital se consultan igual?",
-          "a": "Sí. Tanto Tránsito Municipal de Juárez como de Saltillo capital están integrados al sistema estatal. Consultas con las placas del vehículo y aparece todo el historial de multas en cualquier municipio."
+          "a": "Las multas de tránsito dependen del municipio que las impuso. Consultalas en el portal o en la oficina de tránsito de ese municipio."
         }
       ]
     },
@@ -1774,13 +1734,12 @@
       "meta": "Cómo regularizar tu auto chocolate en Coahuila 2026: requisitos, costo $2,500 MXN, módulos en Saltillo capital, Saltillo, Ramos Arizpe. Guía completa del Decreto Federal.",
       "category": "Tramite",
       "status_chip": "$2,500 MXN · Trámite federal · Cita previa",
-      "intro": "La <strong>regularización de autos chocolate en Coahuila</strong> es el trámite más demandado del estado, especialmente en Saltillo capital por su condición fronteriza con El Paso, Texas. Si tenés un vehículo de procedencia extranjera ingresado al país <strong>antes del 19 de octubre de 2021</strong>, podés legalizarlo de forma federal pagando <strong>$2,500 MXN</strong> en los módulos REPUVE habilitados en Coahuila.<br><br>El Decreto de Regularización fue publicado por el Gobierno Federal y es operado por la Secretaría de Seguridad y Protección Ciudadana (SSPC). Te da <strong>seguridad jurídica</strong>, permite emplacar legalmente en Coahuila, evita decomisos en retenes y te permite circular en todo el país sin riesgo legal.<br><br>En esta guía completa te explicamos desde cero: qué es un auto chocolate, si tu vehículo califica, qué documentos necesitás, cómo pagar, dónde acudir y cómo emplacar después.",
+      "intro": "La <strong>regularización de autos chocolate en Coahuila</strong> es un trámite federal para vehículos de procedencia extranjera. Si tenés un vehículo de procedencia extranjera ingresado al país <strong>antes del 19 de octubre de 2021</strong>, podés legalizarlo de forma federal pagando <strong>$2,500 MXN</strong> en los módulos REPUVE habilitados en Coahuila.<br><br>El Decreto de Regularización fue publicado por el Gobierno Federal y es operado por la Secretaría de Seguridad y Protección Ciudadana (SSPC). Te da <strong>seguridad jurídica</strong>, permite emplacar legalmente en Coahuila, evita decomisos en retenes y te permite circular en todo el país sin riesgo legal.<br><br>En esta guía completa te explicamos desde cero: qué es un auto chocolate, si tu vehículo califica, qué documentos necesitás, cómo pagar, dónde acudir y cómo emplacar después.",
       "sections": [
         {
           "heading": "Qué es un auto chocolate y por qué regularizarlo en Coahuila",
           "body": [
             "Un <strong>auto chocolate</strong> es un vehículo de procedencia extranjera (la mayoría de Estados Unidos) que circula en México sin haber sido legalmente importado. No está registrado en el padrón vehicular nacional, no tiene placas mexicanas oficiales, y técnicamente está en una situación irregular.",
-            "En Saltillo, por la cercanía con la planta Chrysler-Stellantis y General Motors, <strong>se estima que hay más de ~30,000 autos chocolate (concentrados en frontera Coahuila)</strong>. La mayoría están en Saltillo capital (920K habitantes) y zonas aledañas, donde el cruce fronterizo es habitual.",
             "<strong>Por qué regularizar:</strong>",
             "&bull; <strong>Seguridad jurídica:</strong> tenés certeza legal sobre la propiedad del vehículo. Antes de regularizar, si tu auto es robado o accidentado, no podés reclamar legalmente porque 'no existe' en el padrón.",
             "&bull; <strong>Posibilidad de emplacar:</strong> sin regularización no podés conseguir placas mexicanas legales. Con regularización, podés emplacar en Saltillo y circular legalmente.",
@@ -1827,11 +1786,8 @@
         {
           "heading": "Módulos REPUVE para regularización en Saltillo",
           "body": [
-            "En Coahuila hay módulos de regularización en las principales ciudades. Disponibilidad varía según el calendario federal:",
-            "<strong>Saltillo capital:</strong> Carretera a Torreón Km. 25, Cd. Satélite Norte, CP 31074. Lunes a viernes de 8:00 a 15:00. Es el módulo permanente principal. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalles</a>.",
-            "<strong>Saltillo capital:</strong> el módulo de mayor demanda. Varios sub-módulos itinerantes (El Punto, presidencia municipal, Modulo Mitla, Zaragoza, Pronaf). Horarios variables. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver detalles</a>.",
-            "<strong>Ramos Arizpe, Delicias, Arteaga, General Cepeda, Camargo:</strong> módulos itinerantes que abren por periodos de 2-4 semanas. Verificá calendario en regularizaauto.sspc.gob.mx.",
-            "<strong>Tip:</strong> en Saltillo capital los cupos se agotan en días. En módulos itinerantes de municipios chicos hay más disponibilidad. Si podés desplazarte 100-200 km, te ahorra semanas de espera."
+            "Los módulos de regularización y sus fechas los publica la SSPC en <strong>regularizaauto.sspc.gob.mx</strong> al agendar la cita: el sistema muestra solo los módulos abiertos en cada periodo.",
+            "También podés revisar las <a href='/oficinas/'>oficinas de trámite vehicular en Saltillo</a>, pero confirmá en la plataforma que el módulo esté habilitado para regularización."
           ]
         },
         {
@@ -1845,7 +1801,7 @@
             "<strong>6. Agendá cita (10 min):</strong> elegí el módulo (Saltillo, Saltillo capital, etc.) y fecha disponible. Imprimí el comprobante.",
             "<strong>7. Preparate para la cita:</strong> imprimí manifiesto, sacá las 2 fotos del vehículo, reuní todos los documentos en una carpeta.",
             "<strong>8. Día de la cita (1-3 horas):</strong> llegá 30 min antes con el vehículo. Personal del REPUVE: verifica documentos → inspecciona el vehículo (NIV físico) → cobra (si no pagaste antes) → instala chip → entrega constancia de inscripción.",
-            "<strong>9. Después de la regularización: emplacar en Saltillo (1-2 semanas):</strong> con la constancia REPUVE, acudí a Control Vehicular del estado a tramitar placas chihuahuenses. Costo adicional: $1,800-$2,500 MXN.",
+            "<strong>9. Después de la regularización: emplacar en Saltillo (1-2 semanas):</strong> con la constancia REPUVE, acudí a Control Vehicular del estado a tramitar placas de Coahuila. Costo adicional: $1,800-$2,500 MXN.",
             "<strong>10. Pagá refrendo del año:</strong> aproximadamente $700 MXN."
           ]
         },
@@ -1871,7 +1827,7 @@
           "a": "<strong>No califica</strong> para este programa de regularización. Tu opción es la <strong>importación definitiva con agente aduanal</strong>, que es mucho más cara ($50,000-$150,000 MXN) e implica pago de impuestos de importación, ISAN, IVA, etc. Es viable solo para autos de alto valor."
         },
         {
-          "q": "¿Cuánto tiempo total desde el inicio hasta tener placas chihuahuenses?",
+          "q": "¿Cuánto tiempo total desde el inicio hasta tener placas de Coahuila?",
           "a": "<strong>4-8 semanas en promedio</strong>: 1-2 semanas para conseguir cita y completar regularización federal, 1-2 semanas para emplacar en Control Vehicular del estado. En zonas con alta demanda (Saltillo) puede tardar más."
         },
         {
@@ -1908,7 +1864,7 @@
       "slug": "chip-repuve",
       "h1": "Chip REPUVE: Que es, Costo, Donde Ponerlo en Saltillo",
       "title": "Chip REPUVE Saltillo - Que es, Costo, Como Obtenerlo (2026)",
-      "meta": "Todo sobre el chip REPUVE: que es, para que sirve, costo, donde instalarlo en Saltillo. Modulos en Saltillo capital, Ciudad Juarez y municipios. Sin costo, tramite gratuito.",
+      "meta": "Todo sobre el chip REPUVE: qué es, para qué sirve, costo y dónde se instala en Saltillo. La instalación en módulos REPUVE no tiene costo.",
       "category": "Tramite",
       "status_chip": "Gratuito - Instalacion en modulo",
       "intro": "El <strong>chip REPUVE</strong> es un identificador electronico de radiofrecuencia (RFID) que se coloca en el parabrisas de tu vehiculo para vincularlo al Registro Publico Vehicular. En Saltillo, este chip permite que las antenas instaladas en carreteras y puntos de revision identifiquen tu auto, verifiquen su estatus legal y detecten si tiene reporte de robo. La instalacion del chip es <strong>gratuita</strong> y se realiza en los modulos REPUVE del estado.",
@@ -1918,14 +1874,14 @@
           "body": [
             "El chip REPUVE es una <strong>etiqueta de identificacion por radiofrecuencia (RFID)</strong> autoadherible que se coloca en el parabrisas del vehiculo. Mide aproximadamente 7 x 5 cm y es pasiva (no necesita bateria).",
             "<strong>Funciones principales:</strong> identificar el vehiculo de manera unica, vincularlo al padron del REPUVE, permitir la lectura automatica del NIV y datos del propietario por antenas de la policia, ayudar a recuperar vehiculos robados detectados por estas antenas.",
-            "En Saltillo, principalmente en Ciudad Juarez (frontera) y carreteras estatales, hay antenas REPUVE que escanean los chips en tiempo real. Si tu vehiculo tiene reporte de robo, el sistema alerta a las autoridades."
+            "En carreteras y puntos de revisión hay antenas REPUVE que leen los chips en tiempo real. Si el vehículo tiene reporte de robo, el sistema alerta a las autoridades."
           ]
         },
         {
           "heading": "Como obtener el chip REPUVE en Saltillo",
           "body": [
             "<strong>1.</strong> Verifica que tu vehiculo este inscrito en el REPUVE. Si no esta, primero realiza la <a href='/inscribir-vehiculo/'>inscripcion</a>.",
-            "<strong>2.</strong> Agenda cita en el modulo REPUVE mas cercano. En Saltillo: Carretera a Torreón Km. 25. En Ciudad Juarez: ver <a href='/oficinas/centro-recaudacion-saltillo/'>nuestra pagina de oficinas Juarez</a>.",
+            "<strong>2.</strong> Agenda cita en el módulo REPUVE más cercano. Ver <a href='/oficinas/'>oficinas en Saltillo</a>.",
             "<strong>3.</strong> El dia de la cita lleva: identificacion oficial, factura del vehiculo o tarjeta de circulacion, y el vehiculo fisicamente.",
             "<strong>4.</strong> El personal del REPUVE verificara el NIV, escaneara el chip nuevo y lo instalara en el parabrisas (esquina superior derecha).",
             "<strong>5.</strong> Te entregan constancia y un comprobante con el numero de chip asignado."
@@ -1955,7 +1911,7 @@
         },
         {
           "q": "Es obligatorio tener el chip REPUVE en Saltillo?",
-          "a": "La Ley del Registro Publico Vehicular establece que los vehiculos deben estar inscritos en el REPUVE, lo cual implica el chip. Sin embargo, los operativos de verificacion varian por estado. En Saltillo, especialmente en Ciudad Juarez, las autoridades pueden detener vehiculos sin chip."
+          "a": "La Ley del Registro Publico Vehicular establece que los vehiculos deben estar inscritos en el REPUVE, lo cual implica el chip. Sin embargo, los operativos de verificacion varian por estado. En operativos de verificación, las autoridades pueden detener vehiculos sin chip."
         },
         {
           "q": "Puedo instalar el chip yo mismo?",
@@ -1971,7 +1927,7 @@
       "slug": "placas-coahuila",
       "h1": "Placas Coahuila: Tramites de Alta, Baja y Cambio",
       "title": "Placas Saltillo - Alta, Cambio, Reposicion (Guia 2026)",
-      "meta": "Como tramitar placas en Saltillo: alta, cambio, reposicion, baja. Requisitos, costos, oficinas de Control Vehicular en Saltillo capital, Ciudad Juarez y municipios.",
+      "meta": "Cómo tramitar placas en Coahuila: alta, cambio, reposición y baja. Requisitos, costos de referencia y oficinas de trámite vehicular en Saltillo.",
       "category": "Tramite",
       "status_chip": "Control Vehicular - Estado",
       "intro": "Los tramites de <strong>placas vehiculares en Saltillo</strong> se realizan a traves de la Direccion de Control Vehicular del Gobierno del Estado, no directamente en REPUVE. Sin embargo, ambos sistemas estan vinculados: para emplacar tu vehiculo debes haber completado primero la <a href='/inscribir-vehiculo/'>inscripcion al REPUVE</a>. En esta guia te explicamos los tramites mas comunes: alta de placas nuevas, cambio por traspaso, reposicion por daño o robo, y baja vehicular.",
@@ -1983,7 +1939,7 @@
             "<strong>Placas de motocicleta:</strong> mas pequeñas, mismo formato. Ver <a href='/repuve-motos/'>tramites REPUVE motos</a>.",
             "<strong>Placas de servicio publico:</strong> taxis, urbano, transporte de pasajeros, color verde.",
             "<strong>Placas demostradoras:</strong> para agencias y vendedores autorizados.",
-            "<strong>Placas fronterizas:</strong> en Ciudad Juarez y municipios fronterizos, con codigos especiales."
+            "<strong>Placas fronterizas:</strong> en la franja fronteriza norte hay placas con códigos especiales."
           ]
         },
         {
@@ -2009,12 +1965,11 @@
           ]
         },
         {
-          "heading": "Oficinas de Control Vehicular Coahuila",
+          "heading": "Oficinas de trámite vehicular en Saltillo",
           "body": [
-            "<strong>Saltillo capital:</strong> varias oficinas. Direccion principal: Av. Tecnologico Norte 3801, Magisterial Universidad.",
-            "<strong>Ciudad Juarez:</strong> Blvd. Oscar Flores 3920 y otros modulos. Ver <a href='/oficinas/centro-recaudacion-saltillo/'>nuestra pagina de Ciudad Juarez</a>.",
-            "<strong>Cuauhtemoc:</strong> oficina municipal de Control Vehicular en el centro.",
-            "<strong>Otros municipios:</strong> Delicias, Parral, General Cepeda tienen oficinas locales o jornadas itinerantes."
+            "Las oficinas de nuestro directorio en Saltillo, con dirección, mapa y horario, están en el <a href='/oficinas/'>listado de oficinas</a>:",
+            "<strong>Saltillo (Centro de Recaudación):</strong> Bv. Venustiano Carranza, Centro Saltillo. <a href='/oficinas/centro-recaudacion-saltillo/'>Ver ficha</a>.",
+            "<strong>Saltillo (Registro Estatal de Trámites):</strong> Bv. Fundadores, Saltillo. <a href='/oficinas/registro-estatal-tramites/'>Ver ficha</a>."
           ]
         }
       ],
@@ -2206,7 +2161,7 @@
           "body": [
             "<strong>1.</strong> Asegurate de estar al corriente con refrendo y multas pendientes (de lo contrario debes pagarlas antes).",
             "<strong>2.</strong> Reune los documentos segun el caso (robo, siniestro, exportacion, etc.).",
-            "<strong>3.</strong> Acude a Control Vehicular en Saltillo capital, Ciudad Juarez u otro municipio.",
+            "<strong>3.</strong> Acudí a una oficina de trámite vehicular en Saltillo o en otro municipio de Coahuila.",
             "<strong>4.</strong> Entrega placas (si las tienes) y documentos al servidor publico.",
             "<strong>5.</strong> Realiza el pago de derechos de baja vehicular.",
             "<strong>6.</strong> Recibes constancia oficial de baja, conservala para futuros tramites."
@@ -2244,7 +2199,7 @@
       "slug": "reporte-robo-vehicular",
       "h1": "Reporte de Robo Vehicular en Saltillo: Que Hacer",
       "title": "Reporte de Robo de Auto en Saltillo - Guia 2026 Que Hacer",
-      "meta": "Que hacer si te robaron el auto en Saltillo: paso a paso, denuncia, REPUVE, seguros. Telefonos de emergencia y oficinas en Saltillo capital y Ciudad Juarez.",
+      "meta": "Qué hacer si te robaron el auto en Coahuila: paso a paso, denuncia, REPUVE y seguro. Teléfonos de emergencia y dónde denunciar.",
       "category": "Informacion",
       "status_chip": "Emergencia - Actua rapido",
       "intro": "Si <strong>te robaron el auto en Saltillo</strong>, los primeros minutos son cruciales. Mientras mas rapido actues, mayores son las probabilidades de recuperar tu vehiculo. Esta guia te explica exactamente que hacer paso a paso: como reportar a las autoridades, como actualizar el REPUVE, como notificar a tu aseguradora y los telefonos de emergencia en Saltillo. Tambien te explicamos los plazos y derechos como propietario.",
@@ -2263,7 +2218,7 @@
           "heading": "Denuncia ministerial: documento clave",
           "body": [
             "Debes presentar denuncia ante la <strong>Fiscalia General del Estado de Saltillo</strong> dentro de las primeras 24 horas.",
-            "<strong>Donde:</strong> agencia del Ministerio Publico mas cercana o Fiscalia Especializada en Robo de Vehiculos en Saltillo capital o Ciudad Juarez.",
+            "<strong>Dónde:</strong> agencia del Ministerio Público más cercana o Fiscalía General del Estado de Coahuila.",
             "<strong>Que necesitas:</strong> identificacion oficial, tarjeta de circulacion, factura del vehiculo, narracion de los hechos.",
             "<strong>Que te entregan:</strong> Carpeta de Investigacion con folio. ESTE DOCUMENTO ES VITAL para todos los pasos siguientes (REPUVE, seguro, baja vehicular)."
           ]
@@ -2376,7 +2331,7 @@
           "a": "Para el dato mas critico (reporte de robo), si. La base del REPUVE es oficial y actualizada. Para historial detallado (propietarios, accidentes), necesitas servicios complementarios."
         },
         {
-          "q": "Carfax tiene datos de autos chihuahuenses?",
+          "q": "¿Carfax tiene datos de autos de Coahuila?",
           "a": "Si, Carfax Mexico cubre todo el pais. Para autos importados de USA tambien tiene cobertura del historial estadounidense."
         },
         {
@@ -2414,7 +2369,7 @@
           "heading": "Como obtener tu constancia de inscripcion",
           "body": [
             "<strong>Si tu vehiculo ya esta inscrito en REPUVE:</strong> puedes consultar tu NCI en la <a href='/consulta-ciudadana/'>consulta ciudadana</a> usando placa o NIV. El documento como tal lo obtienes en el modulo REPUVE.",
-            "<strong>Si necesitas reposicion (la perdiste):</strong> acude al modulo REPUVE en Saltillo o Ciudad Juarez con tarjeta de circulacion e identificacion. Te imprimen una nueva.",
+            "<strong>Si necesitás reposición (la perdiste):</strong> acudí a un módulo REPUVE en Saltillo con tarjeta de circulación e identificación. Ver <a href='/oficinas/'>oficinas</a>.",
             "<strong>Si tu vehiculo no esta inscrito:</strong> primero debes realizar el tramite de <a href='/inscribir-vehiculo/'>inscripcion</a>. La constancia se genera automaticamente al inscribir."
           ]
         },
@@ -2552,7 +2507,7 @@
         {
           "heading": "Paso 2: Busca con multiples fuentes",
           "body": [
-            "<strong>Lotes establecidos</strong> en Saltillo y Cd Juarez: mayor seguridad pero precios mas altos.",
+            "<strong>Lotes establecidos</strong> en Saltillo: mayor seguridad pero precios más altos.",
             "<strong>Particulares:</strong> mejor precio, pero requiere mas precaucion.",
             "<strong>Plataformas:</strong> Mercado Libre Autos, Kavak, Seminuevos.com tienen filtros y verificaciones.",
             "<strong>Agencias seminuevos:</strong> ofrecen garantia y financiamiento. Generalmente mas caro."
