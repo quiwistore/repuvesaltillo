@@ -76,6 +76,7 @@ schemaArray.unshift({
   {schemaArray.map(s => (
     <script type="application/ld+json" set:html={JSON.stringify(s)} />
   ))}
+  {Astro.url.pathname !== '/404/' && Astro.url.pathname !== '/404.html' && <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7716650869618779" crossorigin="anonymous"></script>}
 </head>
 <body>
   <a href="#main" class="sr-only">Saltar al contenido principal</a>
