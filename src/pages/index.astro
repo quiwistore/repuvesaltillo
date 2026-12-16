@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import ValidadorNIV from '../components/ValidadorNIV.astro';
 import { site, oficinas, getOficinaCapital, pagesCentrales } from '../data/datos.js';
 
 const capital = getOficinaCapital();
@@ -156,6 +157,7 @@ const faqSchema = {
   <!-- INFO CARDS (3 servicios principales) -->
   <section class="section">
     <div class="container">
+      <ValidadorNIV titulo="Revisa un NIV en segundos" />
       <h2 class="section-title">¿Qué necesitas hacer en el REPUVE?</h2>
       <p class="section-subtitle">Las consultas y trámites más comunes en Saltillo, paso a paso.</p>
 

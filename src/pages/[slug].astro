@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import GuiaConsultaOficial from '../components/GuiaConsultaOficial.astro';
+import ValidadorNIV from '../components/ValidadorNIV.astro';
 import { pagesCentrales, getPageBySlug, getRelatedPages, site, iconForCategory, oficinas } from '../data/datos.js';
 
 export function getStaticPaths() {
@@ -354,6 +355,7 @@ const breadcrumbs = [
       <article class="article-main">
         {showForm && (
           <div style="margin-bottom: var(--space-7)">
+            <ValidadorNIV />
             <GuiaConsultaOficial tipo={tipoGuia} />
           </div>
         )}

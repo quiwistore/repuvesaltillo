@@ -1,0 +1,81 @@
+---
+// Validador de NIV (VIN): dígito verificador (norma 49 CFR 565 / ISO 3779) y
+// decodificación con la base pública vPIC de la NHTSA. No consulta robo: para eso, el REPUVE oficial.
+import { site } from '../data/datos.js';
+const URL_CONSULTA = site.official_consulta;
+const { titulo = 'Revisa tu NIV antes de consultar' } = Astro.props;
+---
+<section class="vniv" id="validador">
+  <h2>{titulo}</h2>
+  <p>Escribe el NIV de 17 caracteres. Te decimos si está bien formado, si su dígito verificador es correcto y qué vehículo corresponde según la base pública de fabricantes de la NHTSA. Después lo copias y lo consultas en el REPUVE oficial.</p>
+  <form id="f-niv" autocomplete="off">
+    <label for="niv">NIV o número de serie</label>
+    <div class="vniv-fila">
+      <input id="niv" maxlength="17" placeholder="Ej. 3N1CN7AD5HL800000" spellcheck="false" autocapitalize="characters" required />
+      <button type="submit"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> Revisar NIV</button>
+    </div>
+  </form>
+  <div id="niv-res" aria-live="polite"></div>
+  <p class="vniv-nota">El dígito verificador se calcula en tu navegador. Para identificar el vehículo, el NIV se consulta en la base pública vPIC de la NHTSA (Estados Unidos), que incluye a los fabricantes que venden en Norteamérica. Esta revisión no dice si un vehículo tiene reporte de robo: eso solo lo muestra la <a href={URL_CONSULTA}>consulta oficial del REPUVE</a>.</p>
+</section>
+
+<style is:global>
+  .vniv{background:#f1f6fc;border:1px solid #d6e3f3;border-radius:18px;padding:22px 24px;margin:28px 0}
+  .vniv h2{margin-top:0}
+  .vniv label{font-weight:700;display:block;margin-bottom:8px}
+  .vniv-fila{display:flex;gap:10px;flex-wrap:wrap}
+  .vniv input{flex:1 1 260px;font:inherit;font-size:20px;letter-spacing:.06em;text-transform:uppercase;padding:14px 16px;border-radius:12px;border:2px solid #a9bfdc;background:#fff}
+  .vniv button{font:inherit;font-weight:700;font-size:18px;border:0;border-radius:12px;padding:14px 22px;background:#b4532a;color:#fff;cursor:pointer}
+  #niv-res{margin-top:16px}
+  .vniv-ok,.vniv-mal,.vniv-aviso{background:#fff;border-radius:14px;padding:16px 18px;border-left:6px solid #2f855a}
+  .vniv-mal{border-left-color:#c53030}
+  .vniv-aviso{border-left-color:#c58b00}
+  .vniv-res-dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:10px 0 0}
+  .vniv-res-dl dt{color:#5b6670}
+  .vniv-res-dl dd{margin:0;font-weight:600}
+  .vniv-sig{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .vniv-sig a,.vniv-sig button{font:inherit;font-weight:700;text-decoration:none;border-radius:12px;padding:12px 18px;border:2px solid #1e4f8a;color:#1e4f8a;background:#fff;cursor:pointer}
+  .vniv-sig a.fuerte{background:#1e4f8a;color:#fff}
+  .vniv-nota{font-size:14px;color:#5b6670;margin-top:14px}
+</style>
+
+<script is:inline define:vars={{ URL_CONSULTA }}>
+  (function () {
+    var f = document.getElementById('f-niv'), inp = document.getElementById('niv'), res = document.getElementById('niv-res');
+    var T = { A:1,B:2,C:3,D:4,E:5,F:6,G:7,H:8,J:1,K:2,L:3,M:4,N:5,P:7,R:9,S:2,T:3,U:4,V:5,W:6,X:7,Y:8,Z:9 };
+    var W = [8,7,6,5,4,3,2,10,0,9,8,7,6,5,4,3,2];
+    var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[c]; }); };
+    function digito(v) {
+      var s = 0;
+      for (var i = 0; i < 17; i++) { var c = v[i]; var n = /\d/.test(c) ? +c : T[c]; s += n * W[i]; }
+      var r = s % 11; return r === 10 ? 'X' : String(r);
+    }
+    function siguiente(v) {
+      return '<div class="vniv-sig"><a class="fuerte" href="' + URL_CONSULTA + '">Consultar en el REPUVE oficial</a><button type="button" id="copiar">Copiar NIV</button></div>';
+    }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = inp.value.toUpperCase().replace(/[\s-]/g, '');
+      inp.value = v;
+      if (v.length !== 17) { res.innerHTML = '<div class="vniv-mal">El NIV tiene que tener 17 caracteres; escribiste ' + v.length + '. Los vehículos anteriores a 1981 pueden tener series más cortas: en ese caso consulta directamente en el REPUVE.</div>'; return; }
+      if (/[IOQ]/.test(v)) { res.innerHTML = '<div class="vniv-mal">Un NIV no lleva las letras I, O ni Q. Seguramente es un 1 o un 0: revisa la placa del vehículo.</div>'; return; }
+      if (!/^[A-HJ-NPR-Z0-9]{17}$/.test(v)) { res.innerHTML = '<div class="vniv-mal">El NIV solo lleva letras y números.</div>'; return; }
+      var dv = digito(v), okDv = dv === v[8];
+      var norte = /^[1-5]/.test(v);
+      var dvTxt = okDv ? 'Dígito verificador correcto (posición 9: ' + esc(v[8]) + ').'
+        : (norte ? 'El dígito verificador no coincide: en la posición 9 debería ir ' + esc(dv) + ' y hay ' + esc(v[8]) + '. Revisa que lo hayas copiado bien; si está bien copiado, el NIV podría estar alterado.'
+                 : 'El dígito de la posición 9 no coincide con el cálculo norteamericano, algo habitual en vehículos fabricados para otros mercados.');
+      res.innerHTML = '<div class="' + (okDv ? 'vniv-ok' : (norte ? 'vniv-mal' : 'vniv-aviso')) + '">' + dvTxt + '<br>Buscando el vehículo...</div>';
+      fetch('https://vpic.nhtsa.dot.gov/api/vehicles/DecodeVinValues/' + v + '?format=json').then(function (r) { return r.json(); }).then(function (j) {
+        var x = (j.Results || [])[0] || {};
+        var filas = [['Marca', x.Make], ['Modelo', x.Model], ['Año modelo', x.ModelYear], ['Tipo', x.BodyClass], ['Fabricante', x.Manufacturer], ['País de la planta', x.PlantCountry]].filter(function (p) { return p[1]; });
+        var dl = filas.length ? '<dl class="vniv-res-dl">' + filas.map(function (p) { return '<dt>' + p[0] + '</dt><dd>' + esc(p[1]) + '</dd>'; }).join('') + '</dl>' : '<p>La base de la NHTSA no tiene datos de este NIV. Pasa con algunas marcas que no venden en Estados Unidos.</p>';
+        res.innerHTML = '<div class="' + (okDv ? 'vniv-ok' : (norte ? 'vniv-mal' : 'vniv-aviso')) + '">' + dvTxt + dl + '<p style="margin:10px 0 0">Compara estos datos con la factura y la tarjeta de circulación. Si algo no coincide, no compres.</p>' + siguiente(v) + '</div>';
+        var b = document.getElementById('copiar');
+        if (b) b.addEventListener('click', function () { (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(function () { b.textContent = 'NIV copiado'; }).catch(function () { inp.select(); }); });
+      }).catch(function () {
+        res.innerHTML = '<div class="' + (okDv ? 'vniv-ok' : 'vniv-mal') + '">' + dvTxt + '<p>No pudimos consultar la base de fabricantes en este momento.</p>' + siguiente(v) + '</div>';
+      });
+    });
+  })();
+</script>
